@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>新闻中心 - 妙心生物</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/framer-motion@11/dist/framer-motion.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <div id="app"></div>
+    
+    <script type="text/babel">
+      const { useState, useEffect } = React;
+      const { motion } = FramerMotion;
+      
+      const news = [
+        {
+          date: "2025-07-18",
+          title: "妙心医学满分通过国家卫健委临检中心 6 项室间质评",
+          excerpt: "近日，国家卫生健康委临床检验中心（NCCL）公布了 2025 年第一次肿瘤标志物 A 检测、肿瘤标志物 B 检测、HLA 高分辨检测、细胞因子检测、药物基因检测、特种蛋白检测室间质评结果，妙心医学在这 6 项室间质评中，全部满分通过！",
+          tag: "喜讯",
+          color: "from-red-500 to-rose-500",
+          image: "🏆"
+        },
+        {
+          date: "2025-07-18",
+          title: "携手功能医学专家厉昀教授，共筑健康管理新未来",
+          excerpt: "妙心主动健康板块迎来重要战略合作伙伴，功能医学领域知名专家厉昀教授正式加入妙心生物顾问团队，将为妙心在功能医学检测、健康管理方案制定等方面提供专业指导。",
+          tag: "合作",
+          color: "from-blue-500 to-cyan-500",
+          image: "🤝"
+        },
+        {
+          date: "2025-07-18",
+          title: "校企协同医学检验人才培养 共探产学研融合新路径",
+          excerpt: "妙心生物与河北工程大学达成战略合作，双方将在医学检验人才培养、科研项目合作、实习基地建设等方面展开深度合作，共同探索产学研融合新路径。",
+          tag: "战略",
+          color: "from-purple-500 to-indigo-500",
+          image: "📚"
+        }
+      ];
+      
+      function Navbar() {
+        return (
+          <motion.nav className="fixed top-0 left-0 right-0 z-50 glass backdrop-blur-md bg-gray-900/80 border-b border-gray-800">
+            <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center">
+                  <i data-lucide="dna" className="w-6 h-6 text-white"></i>
+                </div>
+                <div>
+                  <div className="font-bold text-lg">妙心生物</div>
+                  <div className="text-xs text-gray-400">新闻中心</div>
+                </div>
+              </div>
+              
+              <div className="hidden md:flex items-center gap-8">
+                <a href="design-a.html" className="hover:text-emerald-400 transition">首页</a>
+                <a href="products-a.html" className="hover:text-emerald-400 transition">产品与服务</a>
+                <a href="about-a.html" className="hover:text-emerald-400 transition">关于我们</a>
+                <a href="#" className="text-emerald-400 font-medium">新闻中心</a>
+              </div>
+              
+              <button className="bg-gradient-to-r from-emerald-500 to-cyan-500 px-6 py-2 rounded-full font-medium hover:shadow-lg hover:shadow-emerald-500/30 transition">
+                联系我们
+              </button>
+            </div>
+          </motion.nav>
+        );
+      }
+      
+      function Hero() {
+        return (
+          <section className="pt-32 pb-20 px-6">
+            <div className="max-w-7xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-center mb-16"
+              >
+                <h1 className="text-5xl md:text-6xl font-bold mb-4">新闻中心</h1>
+                <p className="text-2xl text-gray-400">Latest News & Updates</p>
+              </motion.div>
+              
+              <div className="flex gap-4 justify-center flex-wrap">
+                {["全部", "喜讯", "合作", "战略", "技术", "活动"].map((tag, i) => (
+                  <button
+                    key={tag}
+                    className={`px-6 py-2 rounded-full font-medium transition ${
+                      i === 0 
+                        ? "bg-gradient-to-r from-emerald-500 to-cyan-500 text-white"
+                        : "glass hover:bg-white/10"
+                    }`}
+                  >
+                    {tag}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function NewsList() {
+        return (
+          <section className="py-20 px-6">
+            <div className="max-w-7xl mx-auto space-y-8">
+              {news.map((item, i) => (
+                <motion.article
+                  key={i}
+                  initial={{ opacity: 0, x: -30 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="glass rounded-2xl p-8 hover:bg-white/10 transition cursor-pointer"
+                >
+                  <div className="grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
+                    <div className="md:col-span-1 text-center">
+                      <div className="text-6xl mb-4">{item.image}</div>
+                      <div className={`inline-block bg-gradient-to-r ${item.color} px-4 py-1 rounded-full text-sm font-medium mb-2`}>
+                        {item.tag}
+                      </div>
+                      <div className="text-gray-400">{item.date}</div>
+                    </div>
+                    
+                    <div className="md:col-span-3">
+                      <h2 className="text-2xl font-bold mb-4">{item.title}</h2>
+                      <p className="text-gray-400 leading-relaxed mb-4">{item.excerpt}</p>
+                      <button className="text-emerald-400 font-medium flex items-center gap-2 hover:gap-3 transition">
+                        阅读更多 <i data-lucide="arrow-right" className="w-4 h-4"></i>
+                      </button>
+                    </div>
+                  </div>
+                </motion.article>
+              ))}
+            </div>
+          </section>
+        );
+      }
+      
+      function Subscribe() {
+        return (
+          <section className="py-20 px-6">
+            <div className="max-w-4xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                className="glass rounded-3xl p-12 text-center"
+              >
+                <h2 className="text-4xl font-bold mb-4">订阅我们的新闻</h2>
+                <p className="text-xl text-gray-400 mb-8">
+                  获取最新的行业动态、产品信息和技术进展
+                </p>
+                <div className="flex flex-wrap gap-4 justify-center">
+                  <input
+                    type="email"
+                    placeholder="您的邮箱地址"
+                    className="glass px-6 py-4 rounded-full w-full md:w-96 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  />
+                  <button className="bg-gradient-to-r from-emerald-500 to-cyan-500 px-8 py-4 rounded-full font-bold hover:shadow-xl hover:shadow-emerald-500/30 transition">
+                    立即订阅
+                  </button>
+                </div>
+              </motion.div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Footer() {
+        return (
+          <footer className="py-12 px-6 border-t border-gray-800">
+            <div className="max-w-7xl mx-auto text-center text-gray-500 text-sm">
+              Copyright © 雄安妙心生物科技有限公司 All Rights Reserved
+            </div>
+          </footer>
+        );
+      }
+      
+      function App() {
+        useEffect(() => {
+          lucide.createIcons();
+        }, []);
+        
+        return (
+          <div className="min-h-screen">
+            <Navbar />
+            <Hero />
+            <NewsList />
+            <Subscribe />
+            <Footer />
+          </div>
+        );
+      }
+      
+      const root = ReactDOM.createRoot(document.getElementById('app'));
+      root.render(<App />);
+    </script>
+  </body>
+</html>

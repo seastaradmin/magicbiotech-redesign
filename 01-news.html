@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新闻中心 - 妙心生物科技</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">妙心生物</div>
+            <div class="hidden md:flex space-x-8 text-gray-600">
+                <a href="01-modern-minimal.html" class="hover:text-indigo-600">首页</a>
+                <a href="01-about.html" class="hover:text-indigo-600">关于我们</a>
+                <a href="01-products.html" class="hover:text-indigo-600">产品服务</a>
+                <a href="01-technology.html" class="hover:text-indigo-600">技术平台</a>
+                <a href="01-news.html" class="text-indigo-600 font-medium">新闻中心</a>
+                <a href="01-contact.html" class="hover:text-indigo-600">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="gradient-hero py-32 pt-40 text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-5xl font-bold mb-6">新闻中心</h1>
+            <p class="text-xl text-indigo-100">了解妙心生物最新动态</p>
+        </div>
+    </section>
+
+    <!-- News Categories -->
+    <section class="py-12 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap gap-4 justify-center">
+                <button class="px-6 py-2 bg-indigo-600 text-white rounded-full font-medium">全部</button>
+                <button class="px-6 py-2 bg-gray-100 text-gray-600 rounded-full font-medium hover:bg-gray-200">公司新闻</button>
+                <button class="px-6 py-2 bg-gray-100 text-gray-600 rounded-full font-medium hover:bg-gray-200">行业资讯</button>
+                <button class="px-6 py-2 bg-gray-100 text-gray-600 rounded-full font-medium hover:bg-gray-200">学术动态</button>
+                <button class="px-6 py-2 bg-gray-100 text-gray-600 rounded-full font-medium hover:bg-gray-200">媒体报道</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News List -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="space-y-8">
+                <!-- News Item 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+                        <div class="bg-indigo-100 rounded-xl h-48 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/>
+                            </svg>
+                        </div>
+                        <div class="md:col-span-2 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-3">
+                                <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">公司新闻</span>
+                                <span class="text-gray-500 text-sm">2024-03-15</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-3">妙心生物与雄安新区中关村科技园达成战略合作</h3>
+                            <p class="text-gray-600 mb-4">
+                                双方将共同打造雄安新区医学检验实验共享平台，推动精准医疗技术在雄安地区的普及应用...
+                            </p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline">阅读更多 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Item 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+                        <div class="bg-purple-100 rounded-xl h-48 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <div class="md:col-span-2 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-3">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-600 text-sm rounded-full">行业资讯</span>
+                                <span class="text-gray-500 text-sm">2024-03-10</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-3">基因检测技术在妇幼健康领域的应用前景</h3>
+                            <p class="text-gray-600 mb-4">
+                                随着基因测序技术的不断发展，遗传性易栓症、复发性流产等疾病的早期筛查和诊断取得了显著进展...
+                            </p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline">阅读更多 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Item 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+                        <div class="bg-indigo-100 rounded-xl h-48 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div class="md:col-span-2 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-3">
+                                <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">学术动态</span>
+                                <span class="text-gray-500 text-sm">2024-03-05</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-3">妙心生物发表多篇 SCI 论文，科研成果显著</h3>
+                            <p class="text-gray-600 mb-4">
+                                公司科研团队在国际知名期刊发表多篇研究论文，涉及基因组学、蛋白质组学等多个前沿领域...
+                            </p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline">阅读更多 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Item 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6">
+                        <div class="bg-purple-100 rounded-xl h-48 flex items-center justify-center">
+                            <svg class="w-20 h-20 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </div>
+                        <div class="md:col-span-2 flex flex-col justify-center">
+                            <div class="flex items-center gap-4 mb-3">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-600 text-sm rounded-full">媒体报道</span>
+                                <span class="text-gray-500 text-sm">2024-02-28</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-3">央视报道：妙心生物助力精准医疗普及</h3>
+                            <p class="text-gray-600 mb-4">
+                                中央电视台对妙心生物进行了专题报道，介绍了公司在基因检测技术产业化方面的创新成果...
+                            </p>
+                            <a href="#" class="text-indigo-600 font-medium hover:underline">阅读更多 →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="flex justify-center mt-12">
+                <div class="flex space-x-2">
+                    <button class="px-4 py-2 bg-indigo-600 text-white rounded-lg">1</button>
+                    <button class="px-4 py-2 bg-white text-gray-600 rounded-lg hover:bg-gray-100">2</button>
+                    <button class="px-4 py-2 bg-white text-gray-600 rounded-lg hover:bg-gray-100">3</button>
+                    <button class="px-4 py-2 bg-white text-gray-600 rounded-lg hover:bg-gray-100">下一页</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-2xl font-bold mb-4">妙心生物科技</div>
+            <p class="text-gray-400 mb-8">雄安新区医学检验实验共享平台</p>
+            <p class="text-gray-500">© 2024 妙心生物科技 版权所有</p>
+        </div>
+    </footer>
+</body>
+</html>

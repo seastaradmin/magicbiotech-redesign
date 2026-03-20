@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>雄安妙心生物科技有限公司 - 方案 B：清新医疗风</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      @keyframes wave {
+        0%, 100% { transform: translateX(0) translateY(0); }
+        50% { transform: translateX(-25%) translateY(10px); }
+      }
+      .wave-animation { animation: wave 20s ease-in-out infinite; }
+      .gradient-text {
+        background: linear-gradient(135deg, #10B981 0%, #3B82F6 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-blue-50 via-emerald-50 to-white text-gray-800 overflow-x-hidden">
+    <div id="app"></div>
+    
+    <script type="text/babel">
+      const { useState, useEffect } = React;
+      
+      const companyData = {
+        stats: [
+          { number: "19988+", label: "服务合作客户" },
+          { number: "100+", label: "专家和技术人员" },
+          { number: "1000+", label: "实验室面积 m²" }
+        ],
+        products: [
+          { title: "生育健康", desc: "不断提升检测技术、优化检测流程", color: "#EC4899" },
+          { title: "遗传病检测", desc: "实现更多遗传病的精准检测", color: "#3B82F6" },
+          { title: "肿瘤检测", desc: "覆盖肿瘤全病程的分子检测", color: "#8B5CF6" },
+          { title: "科技服务", desc: "高水平的测序分析服务", color: "#10B981" }
+        ],
+        business: [
+          { title: "优生优育", items: ["叶酸基因检测 plus", "维生素 D 基因检测", "脊髓性肌萎缩症"], icon: "baby" },
+          { title: "血栓前状态", items: ["同型半胱氨酸代谢谱", "血栓四项", "遗传性易栓症"], icon: "droplet" },
+          { title: "慢病管理", items: ["阿尔兹海默症筛查", "高血压用药基因", "精神用药基因"], icon: "stethoscope" },
+          { title: "免疫状态", items: ["NK 细胞毒性", "淋巴细胞亚群", "HLA 多态性"], icon: "shield" },
+          { title: "肿瘤早筛", items: ["泛癌甲基化", "肺癌甲基化", "肝癌甲基化"], icon: "circle-alert" },
+          { title: "环境与营养", items: ["环境激素检测", "营养与毒物分析", "维生素检测"], icon: "leaf" }
+        ],
+        news: [
+          { date: "2025-07-18", title: "妙心医学满分通过国家卫健委临检中心 6 项室间质评", tag: "喜讯", color: "bg-red-100 text-red-600" },
+          { date: "2025-07-18", title: "携手功能医学专家厉昀教授，共筑健康管理新未来", tag: "合作", color: "bg-blue-100 text-blue-600" },
+          { date: "2025-07-18", title: "校企协同医学检验人才培养 共探产学研融合新路径", tag: "战略", color: "bg-purple-100 text-purple-600" }
+        ]
+      };
+      
+      function Navbar() {
+        const [scrolled, setScrolled] = useState(false);
+        
+        useEffect(() => {
+          const handleScroll = () => setScrolled(window.scrollY > 50);
+          window.addEventListener('scroll', handleScroll);
+          return () => window.removeEventListener('scroll', handleScroll);
+        }, []);
+        
+        return (
+          <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md shadow-lg' : 'bg-transparent'}`}>
+            <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center shadow-lg">
+                  <i data-lucide="dna" className="w-6 h-6 text-white"></i>
+                </div>
+                <div>
+                  <div className="font-bold text-lg">妙心生物</div>
+                  <div className="text-xs text-gray-500">MagicBio</div>
+                </div>
+              </div>
+              
+              <div className="hidden md:flex items-center gap-8">
+                <a href="#" className="hover:text-emerald-600 transition font-medium">首页</a>
+                <a href="#products" className="hover:text-emerald-600 transition font-medium">产品与服务</a>
+                <a href="#business" className="hover:text-emerald-600 transition font-medium">主营板块</a>
+                <a href="#news" className="hover:text-emerald-600 transition font-medium">新闻中心</a>
+                <a href="#about" className="hover:text-emerald-600 transition font-medium">关于我们</a>
+              </div>
+              
+              <button className="bg-gradient-to-r from-emerald-500 to-blue-500 text-white px-6 py-2 rounded-full font-medium shadow-lg hover:shadow-xl transition transform hover:scale-105">
+                联系我们
+              </button>
+            </div>
+          </nav>
+        );
+      }
+      
+      function Hero() {
+        return (
+          <section className="relative min-h-screen flex items-center pt-20">
+            <div className="absolute bottom-0 left-0 right-0 h-64 overflow-hidden">
+              <svg className="wave-animation w-[200%] h-full" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                <path fill="#10B981" fillOpacity="0.1" d="M0,160L48,176C96,192,192,224,288,213.3C384,203,480,149,576,138.7C672,128,768,160,864,181.3C960,203,1056,213,1152,197.3C1248,181,1344,139,1392,117.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+              </svg>
+            </div>
+            
+            <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <div className="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                  <i data-lucide="sparkles" className="w-4 h-4"></i>
+                  雄安新区重点生物科技企业
+                </div>
+                
+                <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                  基因检测
+                  <span className="block gradient-text">守护生命健康</span>
+                </h1>
+                
+                <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+                  以多组学医检数据和生信 AI 人工智能技术，为医疗机构和患者提供
+                  <span className="font-semibold text-emerald-600">体外诊断试剂</span>和
+                  <span className="font-semibold text-emerald-600">医学检验服务</span>
+                </p>
+                
+                <div className="flex flex-wrap gap-4">
+                  <button className="bg-gradient-to-r from-emerald-500 to-blue-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition transform hover:scale-105">
+                    探索产品
+                  </button>
+                  <button className="bg-white text-gray-700 px-8 py-4 rounded-full font-bold text-lg shadow-md hover:shadow-lg transition border-2 border-gray-200">
+                    了解更多
+                  </button>
+                </div>
+                
+                <div className="grid grid-cols-3 gap-6 mt-12">
+                  {companyData.stats.map((stat, i) => (
+                    <div key={i} className="text-center">
+                      <div className="text-3xl font-bold gradient-text">{stat.number}</div>
+                      <div className="text-gray-500 text-sm mt-1">{stat.label}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+              
+              <div className="relative">
+                <div className="relative z-10 bg-white rounded-3xl shadow-2xl p-8">
+                  <div className="rounded-2xl w-full h-80 bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center">
+                    <i data-lucide="flask-conical" className="w-32 h-32 text-white/50"></i>
+                  </div>
+                  <div className="mt-6">
+                    <div className="flex items-center justify-between mb-4">
+                      <h3 className="text-xl font-bold">共享实验室</h3>
+                      <span className="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-medium">1000m²</span>
+                    </div>
+                    <p className="text-gray-600">与中国雄安集团、雄安新区中关村科技园共同打造</p>
+                  </div>
+                </div>
+                
+                <div className="absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br from-emerald-400 to-blue-500 rounded-full opacity-20 blur-2xl"></div>
+                <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full opacity-20 blur-2xl"></div>
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Products() {
+        return (
+          <section id="products" className="py-24 px-6">
+            <div className="max-w-7xl mx-auto">
+              <div className="text-center mb-16">
+                <h2 className="text-4xl font-bold mb-4">产品与服务</h2>
+                <p className="text-gray-600">Products & Services</p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {companyData.products.map((product, i) => (
+                  <div key={i} className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:-translate-y-2">
+                    <div className="h-40" style={{background: product.color}}>
+                      <div className="h-full flex items-center justify-center">
+                        <i data-lucide="flask-conical" className="w-16 h-16 text-white/80"></i>
+                      </div>
+                    </div>
+                    <div className="p-6">
+                      <h3 className="text-xl font-bold mb-2">{product.title}</h3>
+                      <p className="text-gray-600 mb-4">{product.desc}</p>
+                      <button className="text-emerald-600 font-medium flex items-center gap-2 hover:gap-3 transition">
+                        了解更多 <i data-lucide="arrow-right" className="w-4 h-4"></i>
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Business() {
+        return (
+          <section id="business" className="py-24 px-6 bg-white">
+            <div className="max-w-7xl mx-auto">
+              <div className="text-center mb-16">
+                <h2 className="text-4xl font-bold mb-4">主营板块</h2>
+                <p className="text-gray-600">Business Areas</p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {companyData.business.map((item, i) => (
+                  <div key={i} className="bg-gradient-to-br from-gray-50 to-white rounded-2xl p-6 shadow-md hover:shadow-xl transition border border-gray-100 transform hover:scale-103">
+                    <div className="flex items-center gap-3 mb-4">
+                      <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center shadow-lg">
+                        <i data-lucide={item.icon} className="w-6 h-6 text-white"></i>
+                      </div>
+                      <h3 className="text-xl font-bold">{item.title}</h3>
+                    </div>
+                    <ul className="space-y-2">
+                      {item.items.map((sub, j) => (
+                        <li key={j} className="flex items-start gap-2 text-gray-600 text-sm">
+                          <i data-lucide="circle-check" className="w-4 h-4 text-emerald-500 mt-0.5"></i>
+                          {sub}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function News() {
+        return (
+          <section id="news" className="py-24 px-6 bg-gradient-to-br from-emerald-50 to-blue-50">
+            <div className="max-w-7xl mx-auto">
+              <div className="text-center mb-16">
+                <h2 className="text-4xl font-bold mb-4">新闻中心</h2>
+                <p className="text-gray-600">Latest News</p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {companyData.news.map((news, i) => (
+                  <article key={i} className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition transform hover:-translate-y-1">
+                    <div className="flex items-center gap-2 mb-4">
+                      <span className={`${news.color} px-3 py-1 rounded-full text-xs font-medium`}>{news.tag}</span>
+                      <span className="text-gray-500 text-sm">{news.date}</span>
+                    </div>
+                    <h3 className="text-lg font-bold mb-4">{news.title}</h3>
+                    <button className="text-emerald-600 font-medium flex items-center gap-2 hover:gap-3 transition">
+                      阅读更多 <i data-lucide="arrow-right" className="w-4 h-4"></i>
+                    </button>
+                  </article>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Footer() {
+        return (
+          <footer id="about" className="py-16 px-6 bg-gray-900 text-white">
+            <div className="max-w-7xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-400 to-blue-500 flex items-center justify-center">
+                      <i data-lucide="dna" className="w-6 h-6 text-white"></i>
+                    </div>
+                    <div>
+                      <div className="font-bold text-lg">妙心生物</div>
+                      <div className="text-xs text-gray-400">MagicBio</div>
+                    </div>
+                  </div>
+                  <p className="text-gray-400 text-sm leading-relaxed">
+                    雄安新区以"体外诊断试剂 + 检测服务 + 人工智能"为主的生物科技公司
+                  </p>
+                </div>
+                
+                <div>
+                  <h4 className="font-bold mb-4">产品与服务</h4>
+                  <ul className="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" className="hover:text-emerald-400 transition">生育健康</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">遗传病检测</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">肿瘤检测</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">科技服务</a></li>
+                  </ul>
+                </div>
+                
+                <div>
+                  <h4 className="font-bold mb-4">联系我们</h4>
+                  <div className="space-y-3 text-gray-400 text-sm">
+                    <div className="flex items-center gap-2">
+                      <i data-lucide="phone" className="w-4 h-4 text-emerald-400"></i>
+                      <span>400-067-0906</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <i data-lucide="mail" className="w-4 h-4 text-emerald-400"></i>
+                      <span>magicbiotech2024@163.com</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <i data-lucide="globe" className="w-4 h-4 text-emerald-400"></i>
+                      <span>www.magicbiotech.com.cn</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div>
+                  <h4 className="font-bold mb-4">关注我们</h4>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="bg-white p-2 rounded-lg">
+                      <div className="w-full aspect-square bg-gray-200 rounded"></div>
+                      <div className="text-xs text-center mt-2 text-gray-500">官网微信</div>
+                    </div>
+                    <div className="bg-white p-2 rounded-lg">
+                      <div className="w-full aspect-square bg-gray-200 rounded"></div>
+                      <div className="text-xs text-center mt-2 text-gray-500">妙心客服</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+                Copyright © 雄安妙心生物科技有限公司 All Rights Reserved 备案号：冀 ICP 备 2024078435 号 -1
+              </div>
+            </div>
+          </footer>
+        );
+      }
+      
+      function App() {
+        useEffect(() => {
+          lucide.createIcons();
+        }, []);
+        
+        return (
+          <div className="min-h-screen">
+            <Navbar />
+            <Hero />
+            <Products />
+            <Business />
+            <News />
+            <Footer />
+          </div>
+        );
+      }
+      
+      const root = ReactDOM.createRoot(document.getElementById('app'));
+      root.render(<App />);
+    </script>
+  </body>
+</html>

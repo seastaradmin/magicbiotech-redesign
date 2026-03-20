@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>妙心生物科技 - 科技未来风格方案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dark-tech { background: #0a0e27; }
+        .neon-blue { color: #00f0ff; text-shadow: 0 0 20px rgba(0,240,255,0.5); }
+        .neon-purple { color: #bd00ff; text-shadow: 0 0 20px rgba(189,0,255,0.5); }
+        .grid-bg {
+            background-image: 
+                linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        .glow-card { 
+            background: rgba(0,240,255,0.05);
+            border: 1px solid rgba(0,240,255,0.2);
+            box-shadow: 0 0 30px rgba(0,240,255,0.1);
+        }
+        .dna-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body class="dark-tech grid-bg text-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black/50 backdrop-blur-md z-50 border-b border-cyan-900/30">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold neon-blue">MAGIC BIO</div>
+            <div class="hidden md:flex space-x-8 text-cyan-300">
+                <a href="#" class="hover:text-cyan-400 transition">首页</a>
+                <a href="#" class="hover:text-cyan-400 transition">技术平台</a>
+                <a href="#" class="hover:text-cyan-400 transition">解决方案</a>
+                <a href="#" class="hover:text-cyan-400 transition">科研合作</a>
+                <a href="#" class="hover:text-cyan-400 transition">关于</a>
+            </div>
+            <button class="bg-cyan-600 hover:bg-cyan-500 px-6 py-2 rounded-full transition">联系我们</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+        <!-- Animated Background Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-purple-600/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-cyan-600/20 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+            <div class="mb-8">
+                <svg class="w-32 h-32 mx-auto neon-blue dna-animation" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 2v20M8 4c0 8 8 8 8 16M16 4c0 8-8 8-8 16"/>
+                </svg>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-bold mb-6">
+                <span class="neon-blue">精准医疗</span><br/>
+                <span class="text-white">未来已来</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-12 text-cyan-200 max-w-3xl mx-auto">
+                AI 驱动的多组学检测平台<br/>
+                重新定义生命科学的边界
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-cyan-600 hover:bg-cyan-500 text-white px-10 py-4 rounded-full font-semibold transition glow-card">
+                    探索技术平台
+                </button>
+                <button class="border-2 border-cyan-400 text-cyan-400 px-10 py-4 rounded-full font-semibold hover:bg-cyan-400/10 transition">
+                    观看演示视频 →
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Platforms -->
+    <section class="py-20 bg-black/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4 neon-purple">技术平台</h2>
+            <p class="text-center text-cyan-300 mb-16 text-lg">七大核心技术平台，全方位覆盖生命科学研究</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🧬</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">基因组学</h3>
+                    <p class="text-cyan-300/70 text-sm">高通量测序平台</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🔬</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">蛋白质组学</h3>
+                    <p class="text-cyan-300/70 text-sm">质谱分析平台</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">⚗️</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">代谢组学</h3>
+                    <p class="text-cyan-300/70 text-sm">代谢物检测分析</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🦠</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">微生物组学</h3>
+                    <p class="text-cyan-300/70 text-sm">微生物群落分析</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🧫</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">单细胞多组学</h3>
+                    <p class="text-cyan-300/70 text-sm">单细胞测序技术</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">AI 人工智能</h3>
+                    <p class="text-cyan-300/70 text-sm">生信数据分析</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">PCR 平台</h3>
+                    <p class="text-cyan-300/70 text-sm">实时荧光定量 PCR</p>
+                </div>
+                <div class="glow-card p-6 rounded-xl hover:bg-cyan-600/10 transition cursor-pointer">
+                    <div class="text-4xl mb-4">💉</div>
+                    <h3 class="text-xl font-bold text-cyan-400 mb-2">免疫平台</h3>
+                    <p class="text-cyan-300/70 text-sm">免疫检测分析</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="glow-card p-8 rounded-2xl">
+                    <div class="text-6xl font-bold neon-blue mb-2">19,988+</div>
+                    <div class="text-cyan-300">服务合作客户</div>
+                </div>
+                <div class="glow-card p-8 rounded-2xl">
+                    <div class="text-6xl font-bold neon-purple mb-2">100+</div>
+                    <div class="text-cyan-300">专家和技术人员</div>
+                </div>
+                <div class="glow-card p-8 rounded-2xl">
+                    <div class="text-6xl font-bold neon-blue mb-2">1000+m²</div>
+                    <div class="text-cyan-300">实验室面积</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black/50 border-t border-cyan-900/30 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-cyan-300">
+                <div>
+                    <div class="text-2xl font-bold neon-blue mb-4">MAGIC BIO</div>
+                    <p class="text-sm">雄安新区医学检验实验共享平台</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">产品服务</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-cyan-400">基因检测试剂盒</a></li>
+                        <li><a href="#" class="hover:text-cyan-400">医学检验服务</a></li>
+                        <li><a href="#" class="hover:text-cyan-400">科研技术服务</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">应用领域</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-cyan-400">妇幼健康</a></li>
+                        <li><a href="#" class="hover:text-cyan-400">肿瘤防控</a></li>
+                        <li><a href="#" class="hover:text-cyan-400">慢病防控</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">联系我们</h4>
+                    <p class="text-sm">400-xxx-xxxx</p>
+                    <p class="text-sm">info@magicbiotech.com</p>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-cyan-900/30 text-center text-cyan-500 text-sm">
+                © 2024 妙心生物科技 版权所有
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

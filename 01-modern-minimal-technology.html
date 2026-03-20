@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术平台 - 妙心生物科技</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .glass-card { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">妙心生物</div>
+            <div class="hidden md:flex space-x-8 text-gray-600">
+                <a href="01-modern-minimal.html" class="hover:text-indigo-600">首页</a>
+                <a href="01-modern-minimal-about.html" class="hover:text-indigo-600">关于我们</a>
+                <a href="01-modern-minimal-products.html" class="hover:text-indigo-600">产品服务</a>
+                <a href="01-modern-minimal-technology.html" class="text-indigo-600 font-medium">技术平台</a>
+                <a href="01-modern-minimal-news.html" class="hover:text-indigo-600">新闻中心</a>
+                <a href="01-modern-minimal-contact.html" class="hover:text-indigo-600">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-hero min-h-[400px] flex items-center justify-center text-white pt-20">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-5xl font-bold mb-6">技术平台</h1>
+            <p class="text-xl text-indigo-100">七大核心技术 · 全方位覆盖生命科学研究</p>
+        </div>
+    </section>
+
+    <!-- Tech Platforms Grid -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">核心技术平台</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Platform 1 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🧬</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">高通量测序平台</h3>
+                    <p class="text-gray-600 mb-4">新一代基因测序技术，支持全基因组、外显子组、转录组等多种测序应用。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Illumina NovaSeq 6000</li>
+                        <li>• 高通量、高精度</li>
+                        <li>• 支持多种文库构建</li>
+                    </ul>
+                </div>
+
+                <!-- Platform 2 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔬</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">质谱分析平台</h3>
+                    <p class="text-gray-600 mb-4">高分辨率质谱技术，用于蛋白质组学、代谢组学等精准分析。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• Thermo Fisher 质谱仪</li>
+                        <li>• 高灵敏度检测</li>
+                        <li>• 多样本并行处理</li>
+                    </ul>
+                </div>
+
+                <!-- Platform 3 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🧪</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">PCR 平台</h3>
+                    <p class="text-gray-600 mb-4">实时荧光定量 PCR 技术，快速、准确检测基因表达和突变。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• ABI 7500 实时 PCR 系统</li>
+                        <li>• 多重检测能力</li>
+                        <li>• 自动化样本处理</li>
+                    </ul>
+                </div>
+
+                <!-- Platform 4 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">💉</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">免疫平台</h3>
+                    <p class="text-gray-600 mb-4">免疫检测分析技术，包括 ELISA、化学发光等多种检测方法。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• 化学发光免疫分析</li>
+                        <li>• ELISA 检测</li>
+                        <li>• 免疫荧光检测</li>
+                    </ul>
+                </div>
+
+                <!-- Platform 5 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🔍</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">流式细胞平台</h3>
+                    <p class="text-gray-600 mb-4">多色流式细胞分析技术，用于细胞表型分析和功能研究。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• BD FACSAria 流式细胞仪</li>
+                        <li>• 多色同时检测</li>
+                        <li>• 细胞分选功能</li>
+                    </ul>
+                </div>
+
+                <!-- Platform 6 -->
+                <div class="glass-card p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-cyan-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-3xl">🤖</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">AI 人工智能平台</h3>
+                    <p class="text-gray-600 mb-4">生信数据分析与 AI 算法，提供智能化的数据解读和报告生成。</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li>• 自主研发 AI 算法</li>
+                        <li>• 多组学数据整合</li>
+                        <li>• 自动化报告生成</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Multi-omics -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-8">多组学研究体系</h2>
+            <p class="text-center text-gray-600 mb-16 text-lg max-w-3xl mx-auto">深度涵盖基因组学、蛋白质组学、代谢组学、微生物组学、单细胞多组学等前沿领域，全方位展现行业先进水平。</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-3">🧬</div>
+                    <h4 class="font-bold text-gray-800 mb-2">基因组学</h4>
+                    <p class="text-sm text-gray-600">DNA 序列分析</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-3">🔬</div>
+                    <h4 class="font-bold text-gray-800 mb-2">蛋白质组学</h4>
+                    <p class="text-sm text-gray-600">蛋白质表达分析</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-3">⚗️</div>
+                    <h4 class="font-bold text-gray-800 mb-2">代谢组学</h4>
+                    <p class="text-sm text-gray-600">代谢物检测</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-3">🦠</div>
+                    <h4 class="font-bold text-gray-800 mb-2">微生物组学</h4>
+                    <p class="text-sm text-gray-600">菌群分析</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-3">🧫</div>
+                    <h4 class="font-bold text-gray-800 mb-2">单细胞多组学</h4>
+                    <p class="text-sm text-gray-600">单细胞分析</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab Showcase -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">实验室环境</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-indigo-100 to-purple-100 rounded-2xl h-64 flex items-center justify-center">
+                    <svg class="w-32 h-32 text-indigo-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
+                </div>
+                <div class="bg-gradient-to-br from-blue-100 to-cyan-100 rounded-2xl h-64 flex items-center justify-center">
+                    <svg class="w-32 h-32 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                </div>
+                <div class="bg-gradient-to-br from-purple-100 to-pink-100 rounded-2xl h-64 flex items-center justify-center">
+                    <svg class="w-32 h-32 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-2xl font-bold mb-4">妙心生物科技</div>
+            <p class="text-gray-400 mb-8">雄安新区医学检验实验共享平台</p>
+            <p class="text-gray-500">© 2024 妙心生物科技 版权所有</p>
+        </div>
+    </footer>
+</body>
+</html>

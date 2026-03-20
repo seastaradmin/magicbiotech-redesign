@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>产品与服务 - 妙心生物</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://unpkg.com/framer-motion@11/dist/framer-motion.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <div id="app"></div>
+    
+    <script type="text/babel">
+      const { useState, useEffect } = React;
+      const { motion } = FramerMotion;
+      
+      const products = [
+        {
+          id: 1,
+          title: "生育健康",
+          subtitle: "Reproductive Health",
+          desc: "不断提升检测技术、优化检测流程，其基因检测产品与服务日益丰富",
+          gradient: "from-pink-500 to-rose-500",
+          icon: "heart",
+          features: [
+            "无创产前 DNA 检测（NIPT）",
+            "地中海贫血基因检测",
+            "遗传性耳聋基因检测",
+            "脊髓性肌萎缩症（SMA）筛查",
+            "脆性 X 综合征基因检测"
+          ],
+          advantages: [
+            { number: "99.9%", label: "检测准确率" },
+            { number: "7 天", label: "报告周期" },
+            { number: "10000+", label: "累计检测案例" }
+          ],
+          process: [
+            { step: "01", title: "样本采集", desc: "专业医护人员采集外周血" },
+            { step: "02", title: "实验室检测", desc: "高通量测序平台分析" },
+            { step: "03", title: "数据分析", desc: "生物信息学分析解读" },
+            { step: "04", title: "报告发放", desc: "专业遗传咨询师审核" }
+          ]
+        },
+        {
+          id: 2,
+          title: "遗传病检测",
+          subtitle: "Genetic Disease Testing",
+          desc: "实现更多遗传病的精准检测，为降低我国遗传出生缺陷和提高人口健康水平做出贡献",
+          gradient: "from-blue-500 to-cyan-500",
+          icon: "dna",
+          features: [
+            "单基因遗传病基因检测（WES）",
+            "染色体微缺失/微重复检测",
+            "遗传性肿瘤基因检测",
+            "药物代谢基因检测",
+            "携带者筛查"
+          ],
+          advantages: [
+            { number: "500+", label: "检测病种" },
+            { number: "99.5%", label: "检出率" },
+            { number: "14 天", label: "报告周期" }
+          ],
+          process: [
+            { step: "01", title: "临床评估", desc: "遗传咨询师评估风险" },
+            { step: "02", title: "样本采集", desc: "外周血或唾液样本" },
+            { step: "03", title: "基因测序", desc: "二代测序技术" },
+            { step: "04", title: "报告解读", desc: "专家团队审核解读" }
+          ]
+        },
+        {
+          id: 3,
+          title: "肿瘤检测",
+          subtitle: "Oncology Testing",
+          desc: "致力于为高危人群及患者提供覆盖肿瘤全病程的分子检测产品",
+          gradient: "from-purple-500 to-indigo-500",
+          icon: "activity",
+          features: [
+            "泛癌甲基化检测（16/20 种）",
+            "肺癌甲基化检测",
+            "肝癌甲基化检测",
+            "结直肠癌甲基化检测",
+            "宫颈癌甲基化检测",
+            "肿瘤用药基因检测"
+          ],
+          advantages: [
+            { number: "95%", label: "早期检出率" },
+            { number: "10 种+", label: "覆盖癌种" },
+            { number: "5 天", label: "快速出报告" }
+          ],
+          process: [
+            { step: "01", title: "风险评估", desc: "肿瘤风险因素评估" },
+            { step: "02", title: "样本采集", desc: "外周血或组织样本" },
+            { step: "03", title: "甲基化检测", desc: "高通量测序分析" },
+            { step: "04", title: "结果解读", desc: "肿瘤专家解读建议" }
+          ]
+        },
+        {
+          id: 4,
+          title: "科技服务",
+          subtitle: "Technology Services",
+          desc: "高水平的测序分析服务，目前已建立几十种科研服务细分产品类型",
+          gradient: "from-emerald-500 to-teal-500",
+          icon: "microscope",
+          features: [
+            "基因组学测序服务",
+            "转录组学分析",
+            "蛋白质组学检测",
+            "代谢组学分析",
+            "单细胞测序服务",
+            "空间转录组学"
+          ],
+          advantages: [
+            { number: "50+", label: "服务类型" },
+            { number: "1000+", label: "科研项目" },
+            { number: "500+", label: "发表论文" }
+          ],
+          process: [
+            { step: "01", title: "需求沟通", desc: "科研需求详细沟通" },
+            { step: "02", title: "方案设计", desc: "定制化实验方案" },
+            { step: "03", title: "实验执行", desc: "标准化实验流程" },
+            { step: "04", title: "数据分析", desc: "专业生信分析团队" }
+          ]
+        }
+      ];
+      
+      function Navbar() {
+        return (
+          <motion.nav 
+            initial={{ y: -100 }}
+            animate={{ y: 0 }}
+            className="fixed top-0 left-0 right-0 z-50 glass backdrop-blur-md bg-gray-900/80 border-b border-gray-800"
+          >
+            <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center">
+                  <i data-lucide="dna" className="w-6 h-6 text-white"></i>
+                </div>
+                <div>
+                  <div className="font-bold text-lg">妙心生物</div>
+                  <div className="text-xs text-gray-400">产品与服务</div>
+                </div>
+              </div>
+              
+              <div className="hidden md:flex items-center gap-8">
+                <a href="design-a.html" className="hover:text-emerald-400 transition">首页</a>
+                <a href="#" className="text-emerald-400 font-medium">产品与服务</a>
+                <a href="#business" className="hover:text-emerald-400 transition">主营板块</a>
+                <a href="#news" className="hover:text-emerald-400 transition">新闻中心</a>
+                <a href="#about" className="hover:text-emerald-400 transition">关于我们</a>
+              </div>
+              
+              <button className="bg-gradient-to-r from-emerald-500 to-cyan-500 px-6 py-2 rounded-full font-medium hover:shadow-lg hover:shadow-emerald-500/30 transition">
+                联系我们
+              </button>
+            </div>
+          </motion.nav>
+        );
+      }
+      
+      function ProductHero({ product }) {
+        return (
+          <section className="pt-32 pb-20 px-6">
+            <div className="max-w-7xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-center mb-16"
+              >
+                <motion.div 
+                  className={`inline-flex items-center gap-2 bg-gradient-to-r ${product.gradient} bg-opacity-20 px-4 py-2 rounded-full mb-6`}
+                >
+                  <i data-lucide={product.icon} className="w-4 h-4 text-white"></i>
+                  <span className="text-white text-sm font-medium">{product.title}</span>
+                </motion.div>
+                
+                <h1 className="text-5xl md:text-6xl font-bold mb-4">
+                  {product.title}
+                </h1>
+                <p className="text-2xl text-gray-400 mb-6">{product.subtitle}</p>
+                <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+                  {product.desc}
+                </p>
+              </motion.div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Features({ product }) {
+        return (
+          <section className="py-20 px-6 bg-gray-800/50">
+            <div className="max-w-7xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                className="text-center mb-16"
+              >
+                <h2 className="text-4xl font-bold mb-4">检测项目</h2>
+                <p className="text-gray-400">Testing Items</p>
+              </motion.div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {product.features.map((feature, i) => (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, x: -20 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.1 }}
+                    className="glass rounded-xl p-6 hover:bg-white/10 transition flex items-center gap-4"
+                  >
+                    <div className={`w-12 h-12 rounded-lg bg-gradient-to-br ${product.gradient} flex items-center justify-center flex-shrink-0`}>
+                      <i data-lucide="check" className="w-6 h-6 text-white"></i>
+                    </div>
+                    <span className="text-lg">{feature}</span>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Advantages({ product }) {
+        return (
+          <section className="py-20 px-6">
+            <div className="max-w-7xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                className="text-center mb-16"
+              >
+                <h2 className="text-4xl font-bold mb-4">核心优势</h2>
+                <p className="text-gray-400">Core Advantages</p>
+              </motion.div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                {product.advantages.map((adv, i) => (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.1 }}
+                    className="text-center"
+                  >
+                    <div className={`text-6xl font-bold bg-gradient-to-r ${product.gradient} bg-clip-text text-transparent mb-4`}>
+                      {adv.number}
+                    </div>
+                    <div className="text-xl text-gray-300">{adv.label}</div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Process({ product }) {
+        return (
+          <section className="py-20 px-6 bg-gray-800/50">
+            <div className="max-w-7xl mx-auto">
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                className="text-center mb-16"
+              >
+                <h2 className="text-4xl font-bold mb-4">检测流程</h2>
+                <p className="text-gray-400">Testing Process</p>
+              </motion.div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+                {product.process.map((step, i) => (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.1 }}
+                    className="relative"
+                  >
+                    {i < product.process.length - 1 && (
+                      <div className="hidden md:block absolute top-12 left-1/2 w-full h-0.5 bg-gradient-to-r from-emerald-500/50 to-transparent"></div>
+                    )}
+                    <div className="text-center relative z-10">
+                      <div className={`text-5xl font-bold bg-gradient-to-r ${product.gradient} bg-clip-text text-transparent mb-4`}>
+                        {step.step}
+                      </div>
+                      <h3 className="text-xl font-bold mb-2">{step.title}</h3>
+                      <p className="text-gray-400">{step.desc}</p>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      }
+      
+      function CTA() {
+        return (
+          <section className="py-20 px-6">
+            <div className="max-w-4xl mx-auto text-center">
+              <motion.div
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                className="glass rounded-3xl p-12"
+              >
+                <h2 className="text-4xl font-bold mb-6">需要咨询或检测？</h2>
+                <p className="text-xl text-gray-400 mb-8">
+                  我们的专业团队随时为您服务，提供个性化的检测方案和遗传咨询服务
+                </p>
+                <div className="flex flex-wrap gap-4 justify-center">
+                  <button className="bg-gradient-to-r from-emerald-500 to-cyan-500 px-8 py-4 rounded-full font-bold text-lg hover:shadow-xl hover:shadow-emerald-500/30 transition transform hover:scale-105">
+                    立即咨询
+                  </button>
+                  <button className="glass px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition">
+                    查看价格
+                  </button>
+                </div>
+                <div className="mt-8 text-gray-400">
+                  或拨打客服热线：<span className="text-emerald-400 font-bold text-2xl">400-067-0906</span>
+                </div>
+              </motion.div>
+            </div>
+          </section>
+        );
+      }
+      
+      function Footer() {
+        return (
+          <footer className="py-12 px-6 border-t border-gray-800">
+            <div className="max-w-7xl mx-auto text-center text-gray-500 text-sm">
+              Copyright © 雄安妙心生物科技有限公司 All Rights Reserved
+            </div>
+          </footer>
+        );
+      }
+      
+      function App() {
+        const [currentProduct, setCurrentProduct] = useState(products[0]);
+        
+        useEffect(() => {
+          lucide.createIcons();
+        }, []);
+        
+        return (
+          <div className="min-h-screen">
+            <Navbar />
+            
+            {/* 产品选择器 */}
+            <section className="pt-32 px-6">
+              <div className="max-w-7xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+                  {products.map((product, i) => (
+                    <motion.button
+                      key={product.id}
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: i * 0.1 }}
+                      onClick={() => setCurrentProduct(product)}
+                      className={`p-6 rounded-xl transition ${
+                        currentProduct.id === product.id
+                          ? `bg-gradient-to-br ${product.gradient}`
+                          : 'glass hover:bg-white/10'
+                      }`}
+                    >
+                      <div className="flex items-center gap-3">
+                        <i data-lucide={product.icon} className="w-6 h-6"></i>
+                        <span className="font-bold">{product.title}</span>
+                      </div>
+                    </motion.button>
+                  ))}
+                </div>
+              </div>
+            </section>
+            
+            <ProductHero product={currentProduct} />
+            <Features product={currentProduct} />
+            <Advantages product={currentProduct} />
+            <Process product={currentProduct} />
+            <CTA />
+            <Footer />
+          </div>
+        );
+      }
+      
+      const root = ReactDOM.createRoot(document.getElementById('app'));
+      root.render(<App />);
+    </script>
+  </body>
+</html>

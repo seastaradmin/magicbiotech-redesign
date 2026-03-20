@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品与服务 - 妙心生物科技</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .dark-tech { background: #0a0e27; }
+        .neon-blue { color: #00f0ff; text-shadow: 0 0 20px rgba(0,240,255,0.5); }
+        .neon-purple { color: #bd00ff; text-shadow: 0 0 20px rgba(189,0,255,0.5); }
+        .grid-bg { background-image: linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px); background-size: 50px 50px; }
+        .glow-card { background: rgba(0,240,255,0.05); border: 1px solid rgba(0,240,255,0.2); box-shadow: 0 0 30px rgba(0,240,255,0.1); }
+    </style>
+</head>
+<body class="dark-tech grid-bg text-white">
+    <nav class="fixed w-full bg-black/50 backdrop-blur-md z-50 border-b border-cyan-900/30">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold neon-blue">MAGIC BIO</div>
+            <div class="hidden md:flex space-x-8 text-cyan-300">
+                <a href="02-tech-future.html" class="hover:text-cyan-400">首页</a>
+                <a href="02-about.html" class="hover:text-cyan-400">关于我们</a>
+                <a href="02-products.html" class="text-cyan-400">产品服务</a>
+                <a href="02-technology.html" class="hover:text-cyan-400">技术平台</a>
+                <a href="02-news.html" class="hover:text-cyan-400">新闻中心</a>
+                <a href="02-contact.html" class="hover:text-cyan-400">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 neon-blue">产品与服务</h1>
+            <p class="text-xl text-cyan-200">体外诊断试剂 + 检测服务 + 人工智能</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="space-y-16">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="glow-card rounded-3xl p-8 h-64 flex items-center justify-center">
+                        <svg class="w-32 h-32 neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold neon-purple mb-6">体外诊断试剂</h3>
+                        <p class="text-cyan-200 mb-6">自主研发、生产、销售基因检测体外诊断试剂盒</p>
+                        <ul class="space-y-3 text-cyan-300">
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>遗传性易栓症检测试剂盒</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>复发性流产全面检测试剂盒</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>肿瘤早筛基因检测试剂盒</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold neon-purple mb-6">医学检验服务</h3>
+                        <p class="text-cyan-200 mb-6">多组学医检数据和生信 AI 人工智能技术</p>
+                        <ul class="space-y-3 text-cyan-300">
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>高通量基因测序服务</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>质谱分析检测服务</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>生物信息学数据分析</li>
+                        </ul>
+                    </div>
+                    <div class="glow-card rounded-3xl p-8 h-64 flex items-center justify-center">
+                        <svg class="w-32 h-32 neon-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="glow-card rounded-3xl p-8 h-64 flex items-center justify-center">
+                        <svg class="w-32 h-32 neon-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold neon-purple mb-6">科研技术服务</h3>
+                        <p class="text-cyan-200 mb-6">深度涵盖多组学前沿领域的技术平台体系</p>
+                        <ul class="space-y-3 text-cyan-300">
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>基因组学研究服务</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>蛋白质组学分析服务</li>
+                            <li class="flex items-center"><span class="text-cyan-400 mr-3">▸</span>单细胞多组学研究</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black/50 border-t border-cyan-900/30 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center text-cyan-500">
+            © 2024 妙心生物科技 版权所有
+        </div>
+    </footer>
+</body>
+</html>
