@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>妙心生物科技 - 温暖人文风格方案</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/tailwind.css" />
     <style>
         .warm-gradient { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
         .soft-shadow { box-shadow: 0 10px 40px rgba(0,0,0,0.08); }
@@ -24,8 +24,8 @@
             <div class="hidden md:flex space-x-8 text-gray-600">
                 <a href="#" class="hover:text-pink-500 transition">首页</a>
                 <a href="#" class="hover:text-pink-500 transition">检测服务</a>
-                <a href="#" class="hover:text-pink-500 transition">健康方案</a>
-                <a href="#" class="hover:text-pink-500 transition">科普知识</a>
+                <a href="#" class="hover:text-pink-500 transition">解决方案</a>
+                <a href="#" class="hover:text-pink-500 transition">共享平台</a>
                 <a href="#" class="hover:text-pink-500 transition">关于我们</a>
             </div>
             <button class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-2 rounded-full transition">预约咨询</button>
@@ -37,22 +37,23 @@
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
                 <div class="inline-block bg-pink-100 text-pink-600 px-4 py-2 rounded-full text-sm font-medium mb-6">
-                    ❤️ 关爱生命健康
+                    ❤️ 从检测到健康管理
                 </div>
                 <h1 class="text-5xl md:text-6xl font-bold text-gray-800 mb-6 leading-tight">
-                    用科技守护<br/>
-                    <span class="heart-pink">每一个家庭</span>
+                    让检测更早一步<br/>
+                    <span class="heart-pink">让健康更安心</span>
                 </h1>
                 <p class="text-xl text-gray-600 mb-8 leading-relaxed">
-                    妙心生物专注于遗传性易栓症、复发性流产全面检测方案，
-                    为千万家庭带来精准的健康管理和温暖的医疗关怀。
+                    妙心生物以体外诊断试剂、医学检验服务和生信 AI 为核心，
+                    面向妇幼健康、功能医学、慢病防控与感染防治，
+                    提供更温和、更可信的健康解决方案。
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
                     <button class="bg-pink-500 hover:bg-pink-600 text-white px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl transition">
-                        免费健康咨询
+                        预约检测咨询
                     </button>
                     <button class="bg-white text-pink-500 px-8 py-4 rounded-full font-semibold shadow-md hover:shadow-lg transition border-2 border-pink-200">
-                        了解检测项目
+                        查看解决方案
                     </button>
                 </div>
             </div>
@@ -67,8 +68,8 @@
                                 <div class="w-12 h-12 rounded-full bg-green-200 border-2 border-white"></div>
                             </div>
                             <div>
-                                <div class="font-bold text-gray-800">19,988+ 家庭信赖</div>
-                                <div class="text-sm text-gray-500">选择我们的检测服务</div>
+                                <div class="font-bold text-gray-800">19,988+ 机构与家庭信赖</div>
+                                <div class="text-sm text-gray-500">选择妙心的检验与健康服务</div>
                             </div>
                         </div>
                     </div>
@@ -80,8 +81,8 @@
     <!-- Care Section -->
     <section class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">我们关心的</h2>
-            <p class="text-center text-gray-600 mb-16 text-lg">用专业与爱心，守护您的全生命周期健康</p>
+            <h2 class="text-4xl font-bold text-center text-gray-800 mb-4">我们服务的场景</h2>
+            <p class="text-center text-gray-600 mb-16 text-lg">以试剂、检验和 AI 解读能力，服务更真实的健康需求</p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-pink-50 rounded-2xl p-8 hover:shadow-lg transition">
@@ -91,7 +92,7 @@
                         </svg>
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-4">妇幼健康</h3>
-                    <p class="text-gray-600 mb-4">复发性流产全面检测方案，为孕育保驾护航</p>
+                    <p class="text-gray-600 mb-4">围绕孕前、孕期与出生缺陷筛查，提供更温和的检测支持</p>
                     <a href="#" class="text-pink-500 font-medium hover:underline">了解更多 →</a>
                 </div>
                 <div class="bg-blue-50 rounded-2xl p-8 hover:shadow-lg transition">
@@ -100,8 +101,8 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-4">肿瘤防控</h3>
-                    <p class="text-gray-600 mb-4">早期筛查与风险评估，防患于未然</p>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">功能医学</h3>
+                    <p class="text-gray-600 mb-4">多组学健康评估与营养代谢分析，帮助主动健康管理</p>
                     <a href="#" class="text-blue-500 font-medium hover:underline">了解更多 →</a>
                 </div>
                 <div class="bg-green-50 rounded-2xl p-8 hover:shadow-lg transition">
@@ -110,8 +111,8 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-4">慢病管理</h3>
-                    <p class="text-gray-600 mb-4">个性化健康管理方案，提升生活质量</p>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">慢病防控</h3>
+                    <p class="text-gray-600 mb-4">从风险评估到个体化管理，让长期健康管理更可持续</p>
                     <a href="#" class="text-green-500 font-medium hover:underline">了解更多 →</a>
                 </div>
             </div>
@@ -128,16 +129,16 @@
                     <div class="text-gray-600">服务家庭</div>
                 </div>
                 <div>
-                    <div class="text-5xl font-bold text-pink-500 mb-2">100+</div>
-                    <div class="text-gray-600">专家团队</div>
-                </div>
-                <div>
                     <div class="text-5xl font-bold text-pink-500 mb-2">1000+m²</div>
-                    <div class="text-gray-600">实验室面积</div>
+                    <div class="text-gray-600">独立医学检验实验室</div>
                 </div>
                 <div>
-                    <div class="text-5xl font-bold text-pink-500 mb-2">24h</div>
-                    <div class="text-gray-600">快速响应</div>
+                    <div class="text-5xl font-bold text-pink-500 mb-2">5+</div>
+                    <div class="text-gray-600">核心技术平台</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold text-pink-500 mb-2">100+</div>
+                    <div class="text-gray-600">专家与技术人员</div>
                 </div>
             </div>
         </div>
@@ -146,8 +147,8 @@
     <!-- CTA Section -->
     <section class="py-20 bg-gradient-to-r from-pink-500 to-pink-600">
         <div class="max-w-4xl mx-auto px-6 text-center">
-            <h2 class="text-4xl font-bold text-white mb-6">开启您的精准健康管理之旅</h2>
-            <p class="text-xl text-pink-100 mb-8">专业团队为您提供一对一咨询服务</p>
+            <h2 class="text-4xl font-bold text-white mb-6">把检测、服务与 AI 放进同一条健康路径</h2>
+            <p class="text-xl text-pink-100 mb-8">更适合功能医学、妇幼健康、感染防治与慢病防控场景</p>
             <button class="bg-white text-pink-500 px-10 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl transition">
                 立即预约咨询
             </button>
@@ -170,9 +171,9 @@
                 <div>
                     <h4 class="font-bold mb-4">检测服务</h4>
                     <ul class="space-y-2 text-gray-400 text-sm">
-                        <li><a href="#" class="hover:text-white">遗传性易栓症检测</a></li>
-                        <li><a href="#" class="hover:text-white">复发性流产检测</a></li>
-                        <li><a href="#" class="hover:text-white">基因检测试剂盒</a></li>
+                        <li><a href="#" class="hover:text-white">体外诊断试剂</a></li>
+                        <li><a href="#" class="hover:text-white">医学检验服务</a></li>
+                        <li><a href="#" class="hover:text-white">生信 AI 分析</a></li>
                     </ul>
                 </div>
                 <div>

@@ -4,243 +4,349 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>妙心生物科技 - 专业企业风格方案</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/tailwind.css" />
     <style>
-        .corp-blue { color: #1e3a5f; }
-        .corp-blue-bg { background-color: #1e3a5f; }
-        .corp-gold { color: #c9a959; }
-        .corp-gold-bg { background-color: #c9a959; }
+        .corp-navy { color: #17324d; }
+        .corp-navy-bg { background-color: #17324d; }
+        .corp-ink { color: #23384d; }
+        .corp-mint { color: #2f8f73; }
+        .corp-mint-bg { background-color: #2f8f73; }
+        .corp-line { background: linear-gradient(90deg, rgba(23,50,77,0.18), rgba(23,50,77,0.02)); }
     </style>
 </head>
-<body class="bg-white">
-    <!-- Top Bar -->
-    <div class="bg-gray-100 py-2">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center text-sm text-gray-600">
-            <div>📍 雄安新区医学检验实验共享平台</div>
-            <div class="flex space-x-6">
-                <span>📞 400-xxx-xxxx</span>
-                <span>📧 info@magicbiotech.com</span>
+<body class="bg-[#f5f7f9] text-slate-900">
+    <div class="bg-[#edf2f5] py-2.5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-2 text-sm text-slate-600 md:flex-row md:items-center md:justify-between">
+            <div>雄安新区体外诊断与医学检验共享平台</div>
+            <div class="flex flex-wrap gap-5">
+                <span>独立医学检验实验室</span>
+                <span>产学研医用协同</span>
+                <span>400-067-0906</span>
             </div>
         </div>
     </div>
 
-    <!-- Navigation -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex justify-between items-center py-4">
-                <div class="flex items-center space-x-3">
-                    <div class="w-12 h-12 corp-blue-bg rounded flex items-center justify-center">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-                        </svg>
-                    </div>
-                    <div>
-                        <div class="text-2xl font-bold corp-blue">妙心生物科技</div>
-                        <div class="text-xs text-gray-500">MAGIC BIOTECHNOLOGY</div>
-                    </div>
+    <nav class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl corp-navy-bg flex items-center justify-center">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
                 </div>
-                <div class="hidden lg:flex space-x-1">
-                    <a href="#" class="px-6 py-3 corp-blue-bg text-white font-medium">首页</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">关于我们</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">产品服务</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">技术平台</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">科研合作</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">新闻中心</a>
-                    <a href="#" class="px-6 py-3 text-gray-700 hover:bg-gray-100 font-medium">联系我们</a>
+                <div>
+                    <div class="text-2xl font-bold corp-navy">妙心生物科技</div>
+                    <div class="text-xs tracking-[0.22em] text-slate-400 uppercase">Magic Biotech</div>
                 </div>
+            </div>
+            <div class="hidden lg:flex items-center gap-1">
+                <a href="#" class="px-5 py-3 corp-navy-bg text-white font-medium rounded-t-xl">首页</a>
+                <a href="#capabilities" class="px-5 py-3 text-slate-700 hover:bg-slate-100 font-medium rounded-t-xl">核心能力</a>
+                <a href="#platforms" class="px-5 py-3 text-slate-700 hover:bg-slate-100 font-medium rounded-t-xl">技术平台</a>
+                <a href="#solutions" class="px-5 py-3 text-slate-700 hover:bg-slate-100 font-medium rounded-t-xl">解决方案</a>
+                <a href="#ecosystem" class="px-5 py-3 text-slate-700 hover:bg-slate-100 font-medium rounded-t-xl">平台协同</a>
+                <a href="#" class="px-5 py-3 text-slate-700 hover:bg-slate-100 font-medium rounded-t-xl">联系我们</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="relative h-[600px] overflow-hidden bg-gradient-to-r from-[#1e3a5f] to-[#0f2744]">
+    <section class="relative overflow-hidden bg-[linear-gradient(135deg,_#17324d_0%,_#10263d_48%,_#0d1d31_100%)]">
         <div class="absolute inset-0 opacity-15">
             <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-                <path d="M0 50 Q25 30, 50 50 T100 50" stroke="#ffffff" fill="none" stroke-width="0.5"/>
-                <path d="M0 60 Q25 40, 50 60 T100 60" stroke="#ffffff" fill="none" stroke-width="0.5"/>
-                <path d="M0 70 Q25 50, 50 70 T100 70" stroke="#ffffff" fill="none" stroke-width="0.5"/>
+                <path d="M0 42 Q25 26, 50 42 T100 42" stroke="#ffffff" fill="none" stroke-width="0.45"/>
+                <path d="M0 54 Q25 38, 50 54 T100 54" stroke="#ffffff" fill="none" stroke-width="0.45"/>
+                <path d="M0 66 Q25 50, 50 66 T100 66" stroke="#ffffff" fill="none" stroke-width="0.45"/>
             </svg>
         </div>
-        <div class="relative max-w-7xl mx-auto px-6 h-full flex items-center z-10">
-            <div class="text-white max-w-3xl">
-                <div class="text-[#c9a959] font-medium mb-4 tracking-wider uppercase text-sm">体外诊断试剂 + 检测服务 + 人工智能</div>
+        <div class="relative max-w-7xl mx-auto px-6 py-20 md:py-24 lg:py-28 grid gap-16 lg:grid-cols-[1.1fr_0.9fr] items-center z-10">
+            <div class="text-white">
+                <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm text-white/80 mb-6">
+                    <span class="h-2 w-2 rounded-full bg-[#6ee7c8]"></span>
+                    体外诊断试剂 + 医学检验服务 + 生信 AI
+                </div>
                 <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight text-white">
-                    精准医学<br/>
-                    解决方案提供商
+                    体外诊断与智能检验
+                    <span class="block text-[#9fe9d4]">解决方案平台</span>
                 </h1>
-                <p class="text-xl text-blue-100 mb-8 leading-relaxed">
-                    妙心生物专注于基因检测体外诊断试剂盒的研发、生产与销售，
-                    依托多组学医检数据和 AI 技术，为医疗机构提供专业医学检验服务
+                <p class="text-xl text-slate-200 mb-8 leading-relaxed max-w-3xl">
+                    雄安妙心生物科技有限公司 / 雄安妙心医学检验有限公司，
+                    围绕体外诊断试剂、医学检验服务与生信 AI，整合高通量测序、质谱、 PCR、免疫、流式细胞等平台能力，
+                    为医疗机构、科研团队与患者提供持续服务。
                 </p>
-                <div class="flex space-x-4">
-                    <button class="corp-gold-bg text-white px-8 py-4 font-semibold hover:bg-yellow-600 transition">
-                        查看产品目录
+                <div class="flex flex-wrap gap-4">
+                    <button class="corp-mint-bg text-white px-8 py-4 font-semibold rounded-xl hover:opacity-90 transition">
+                        查看核心能力
                     </button>
-                    <button class="border-2 border-white text-white px-8 py-4 font-semibold hover:bg-white/10 transition">
+                    <button class="border border-white/30 text-white px-8 py-4 font-semibold rounded-xl hover:bg-white/10 transition">
                         联系商务合作
                     </button>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Company Intro -->
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                <div>
-                    <h2 class="text-4xl font-bold corp-blue mb-6">关于妙心生物</h2>
-                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
-                        雄安妙心生物科技有限公司/雄安妙心医学检验有限公司，是雄安新区以"体外诊断试剂 + 检测服务 + 人工智能"为主的生物科技公司。
-                    </p>
-                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
-                        公司拥有独立医学检验实验室（雄安妙心医学检验有限公司，独立法人，注册资本 1000 万），且与中国雄安集团城市发展投资有限公司、雄安新区中关村科技园共同打造雄安新区医学检验实验共享平台。
-                    </p>
-                    <p class="text-gray-600 text-lg leading-relaxed">
-                        妙心生物紧紧围绕雄安"妙不可言，心向往之"未来之城的定位，深度融合"产、学、研、医、用"，为功能医学、妇幼健康、感染防治、肿瘤防控、慢病防控、公共卫生等提供解决方案。
-                    </p>
+            <div class="rounded-[2rem] bg-white p-7 shadow-[0_30px_80px_rgba(0,0,0,0.18)]">
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <div class="text-sm font-medium text-slate-500">平台概览</div>
+                        <div class="mt-1 text-2xl font-bold corp-navy">医学检验与科研转化能力</div>
+                    </div>
+                    <span class="rounded-full bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700">雄安新区</span>
                 </div>
-                <div class="bg-gray-100 rounded-lg p-8">
-                    <div class="grid grid-cols-2 gap-6">
-                        <div class="text-center p-6 bg-white rounded-lg shadow">
-                            <div class="text-4xl font-bold corp-blue mb-2">19,988+</div>
-                            <div class="text-gray-600">服务合作客户</div>
-                        </div>
-                        <div class="text-center p-6 bg-white rounded-lg shadow">
-                            <div class="text-4xl font-bold corp-blue mb-2">100+</div>
-                            <div class="text-gray-600">专家和技术人员</div>
-                        </div>
-                        <div class="text-center p-6 bg-white rounded-lg shadow">
-                            <div class="text-4xl font-bold corp-blue mb-2">1000+m²</div>
-                            <div class="text-gray-600">实验室面积</div>
-                        </div>
-                        <div class="text-center p-6 bg-white rounded-lg shadow">
-                            <div class="text-4xl font-bold corp-blue mb-2">7+</div>
-                            <div class="text-gray-600">技术平台</div>
-                        </div>
+                <div class="grid grid-cols-2 gap-4 mb-6">
+                    <div class="rounded-2xl bg-slate-50 p-5">
+                        <div class="text-3xl font-bold corp-navy">19,988+</div>
+                        <div class="text-sm text-slate-500 mt-2">服务合作客户</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-5">
+                        <div class="text-3xl font-bold corp-navy">1000+m²</div>
+                        <div class="text-sm text-slate-500 mt-2">独立医学检验实验室</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-5">
+                        <div class="text-3xl font-bold corp-navy">5+</div>
+                        <div class="text-sm text-slate-500 mt-2">核心技术平台</div>
+                    </div>
+                    <div class="rounded-2xl bg-slate-50 p-5">
+                        <div class="text-3xl font-bold corp-navy">100+</div>
+                        <div class="text-sm text-slate-500 mt-2">专家与技术人员</div>
+                    </div>
+                </div>
+                <div class="rounded-[1.5rem] bg-[linear-gradient(135deg,_#f2f7f4_0%,_#eef4f7_100%)] p-6">
+                    <div class="text-sm font-medium text-slate-500 mb-3">共享平台协同</div>
+                    <div class="text-lg font-semibold corp-navy leading-8">
+                        与中国雄安集团城市发展投资有限公司、
+                        雄安新区中关村科技园共同打造医学检验实验共享平台
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Business Areas -->
-    <section class="py-20 bg-gray-50">
+    <section class="py-20 bg-white" id="capabilities">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center corp-blue mb-4">业务领域</h2>
-            <p class="text-center text-gray-600 mb-16 text-lg">三大核心业务板块，全方位服务医疗健康产业</p>
-            
+            <div class="max-w-3xl mb-14">
+                <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">Core Capabilities</div>
+                <h2 class="mt-4 text-4xl font-bold corp-navy">围绕试剂、检验与 AI 的三大核心体系</h2>
+            </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-lg shadow-lg border-t-4 corp-blue-bg">
-                    <div class="w-16 h-16 corp-blue-bg rounded flex items-center justify-center mb-6">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="bg-[#f8fafb] p-8 rounded-[1.75rem] border border-slate-200">
+                    <div class="w-14 h-14 rounded-2xl corp-navy-bg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold corp-blue mb-4">体外诊断试剂</h3>
-                    <p class="text-gray-600 mb-4">自主研发、生产、销售基因检测体外诊断试剂盒</p>
-                    <ul class="space-y-2 text-gray-600">
-                        <li>• 遗传性易栓症检测试剂盒</li>
-                        <li>• 复发性流产检测试剂盒</li>
-                        <li>• 肿瘤早筛检测试剂盒</li>
+                    <h3 class="text-2xl font-bold corp-navy mb-4">体外诊断试剂</h3>
+                    <p class="text-slate-600 leading-7 mb-5">自主研发、生产、销售基因检测体外诊断试剂盒，面向临床与公共卫生场景构建产品能力。</p>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• 基因检测体外诊断试剂盒</li>
+                        <li>• 肿瘤早筛与风险评估产品</li>
+                        <li>• 妇幼与慢病相关检测试剂</li>
                     </ul>
                 </div>
-                <div class="bg-white p-8 rounded-lg shadow-lg border-t-4 corp-gold-bg">
-                    <div class="w-16 h-16 corp-gold-bg rounded flex items-center justify-center mb-6">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="bg-[#f8fafb] p-8 rounded-[1.75rem] border border-slate-200">
+                    <div class="w-14 h-14 rounded-2xl corp-mint-bg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold corp-blue mb-4">医学检验服务</h3>
-                    <p class="text-gray-600 mb-4">多组学医检数据和生信 AI 人工智能技术</p>
-                    <ul class="space-y-2 text-gray-600">
-                        <li>• 高通量测序服务</li>
-                        <li>• 质谱分析服务</li>
-                        <li>• 生物信息学分析</li>
+                    <h3 class="text-2xl font-bold corp-navy mb-4">医学检验服务</h3>
+                    <p class="text-slate-600 leading-7 mb-5">依托独立医学检验实验室，为医疗机构与患者提供规范、持续、可落地的医学检验服务。</p>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• 多组学检测与结果支持</li>
+                        <li>• 独立实验室检验服务</li>
+                        <li>• 面向机构与平台的协同服务</li>
                     </ul>
                 </div>
-                <div class="bg-white p-8 rounded-lg shadow-lg border-t-4 corp-blue-bg">
-                    <div class="w-16 h-16 corp-blue-bg rounded flex items-center justify-center mb-6">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="bg-[#f8fafb] p-8 rounded-[1.75rem] border border-slate-200">
+                    <div class="w-14 h-14 rounded-2xl corp-navy-bg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
                         </svg>
                     </div>
-                    <h3 class="text-2xl font-bold corp-blue mb-4">科研技术服务</h3>
-                    <p class="text-gray-600 mb-4">深度涵盖多组学前沿领域的技术平台体系</p>
-                    <ul class="space-y-2 text-gray-600">
-                        <li>• 基因组学研究</li>
-                        <li>• 蛋白质组学研究</li>
-                        <li>• 单细胞多组学研究</li>
+                    <h3 class="text-2xl font-bold corp-navy mb-4">生信 AI 与科研平台</h3>
+                    <p class="text-slate-600 leading-7 mb-5">以生信 AI 为数据中台，协同多技术平台，推动科研成果转化和临床应用落地。</p>
+                    <ul class="space-y-2 text-slate-600">
+                        <li>• 生信 AI 解读与数据分析</li>
+                        <li>• 多技术平台协同研发</li>
+                        <li>• 产学研医用一体化转化</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Partners -->
-    <section class="py-20 bg-white">
+    <section class="py-20 bg-[#f8fbfc]">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center corp-blue mb-16">合作伙伴</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="bg-gray-100 p-8 rounded-lg flex items-center justify-center">
-                    <div class="text-gray-400 font-bold text-xl">中国雄安集团</div>
+            <div class="grid gap-10 lg:grid-cols-[0.88fr_1.12fr] lg:items-center">
+                <div>
+                    <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">Business Loop</div>
+                    <h2 class="mt-4 text-4xl font-bold corp-navy">从试剂研发到医学检验交付的完整业务闭环</h2>
+                    <p class="mt-5 text-lg leading-8 text-slate-600">
+                        这套企业官网方向强调的不是单点能力，而是把体外诊断试剂、医学检验服务、生信 AI 与共享平台协同
+                        组织成一条清晰的业务主线，让机构客户更容易理解公司的整体交付能力。
+                    </p>
                 </div>
-                <div class="bg-gray-100 p-8 rounded-lg flex items-center justify-center">
-                    <div class="text-gray-400 font-bold text-xl">雄安中关村科技园</div>
-                </div>
-                <div class="bg-gray-100 p-8 rounded-lg flex items-center justify-center">
-                    <div class="text-gray-400 font-bold text-xl">医疗机构</div>
-                </div>
-                <div class="bg-gray-100 p-8 rounded-lg flex items-center justify-center">
-                    <div class="text-gray-400 font-bold text-xl">科研院校</div>
+
+                <div class="grid gap-5 md:grid-cols-2">
+                    <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-[0_18px_50px_rgba(15,23,42,0.04)]">
+                        <div class="text-sm font-medium text-slate-400">01</div>
+                        <div class="mt-3 text-2xl font-bold corp-navy">试剂研发与产品化</div>
+                        <p class="mt-3 text-slate-600 leading-7">围绕基因检测体外诊断试剂盒进行自主研发、生产与产品布局。</p>
+                    </div>
+                    <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-[0_18px_50px_rgba(15,23,42,0.04)]">
+                        <div class="text-sm font-medium text-slate-400">02</div>
+                        <div class="mt-3 text-2xl font-bold corp-navy">独立实验室服务</div>
+                        <p class="mt-3 text-slate-600 leading-7">依托独立医学检验实验室承接检测服务、结果支持和持续服务交付。</p>
+                    </div>
+                    <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-[0_18px_50px_rgba(15,23,42,0.04)]">
+                        <div class="text-sm font-medium text-slate-400">03</div>
+                        <div class="mt-3 text-2xl font-bold corp-navy">多组学与 AI 解读</div>
+                        <p class="mt-3 text-slate-600 leading-7">以多组学医检数据和生信 AI 提升结果分析、科研研发和成果转化效率。</p>
+                    </div>
+                    <div class="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-[0_18px_50px_rgba(15,23,42,0.04)]">
+                        <div class="text-sm font-medium text-slate-400">04</div>
+                        <div class="mt-3 text-2xl font-bold corp-navy">共享平台协同交付</div>
+                        <p class="mt-3 text-slate-600 leading-7">通过共享平台和合作网络，将科研、临床、产业与区域服务更紧密地协同起来。</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="corp-blue-bg text-white py-16">
+    <section class="py-20 bg-[#f3f6f8]" id="platforms">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-14">
+                <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">Technology Platforms</div>
+                <h2 class="mt-4 text-4xl font-bold corp-navy">支撑临床服务与科研转化的技术平台矩阵</h2>
+                <p class="mt-5 max-w-3xl text-lg text-slate-600 leading-8">公司整合高通量测序平台、质谱平台、PCR 平台、免疫平台、流式细胞平台等能力，为试剂开发、医学检验服务和解决方案交付提供支撑。</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+                <div class="rounded-[1.5rem] bg-white p-6 border border-slate-200">
+                    <div class="text-sm font-medium text-slate-400 mb-3">01</div>
+                    <div class="text-xl font-bold corp-navy">高通量测序</div>
+                </div>
+                <div class="rounded-[1.5rem] bg-white p-6 border border-slate-200">
+                    <div class="text-sm font-medium text-slate-400 mb-3">02</div>
+                    <div class="text-xl font-bold corp-navy">质谱平台</div>
+                </div>
+                <div class="rounded-[1.5rem] bg-white p-6 border border-slate-200">
+                    <div class="text-sm font-medium text-slate-400 mb-3">03</div>
+                    <div class="text-xl font-bold corp-navy">PCR 平台</div>
+                </div>
+                <div class="rounded-[1.5rem] bg-white p-6 border border-slate-200">
+                    <div class="text-sm font-medium text-slate-400 mb-3">04</div>
+                    <div class="text-xl font-bold corp-navy">免疫平台</div>
+                </div>
+                <div class="rounded-[1.5rem] bg-white p-6 border border-slate-200">
+                    <div class="text-sm font-medium text-slate-400 mb-3">05</div>
+                    <div class="text-xl font-bold corp-navy">流式细胞平台</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white" id="solutions">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-14">
+                <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">Solutions</div>
+                <h2 class="mt-4 text-4xl font-bold corp-navy">聚焦真实医疗与公共健康场景</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">功能医学</h3>
+                    <p class="text-slate-600 leading-7">借助多组学评估与 AI 分析，支持主动健康管理与个性化干预。</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">妇幼健康</h3>
+                    <p class="text-slate-600 leading-7">围绕孕前、孕期与出生缺陷筛查，提供更稳健的检测支持。</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">感染防治</h3>
+                    <p class="text-slate-600 leading-7">面向病原检测、免疫状态评估和感染风险防控，提升响应效率。</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">肿瘤防控</h3>
+                    <p class="text-slate-600 leading-7">覆盖肿瘤早筛、风险评估和全病程支持，服务精准肿瘤医学。</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">慢病防控</h3>
+                    <p class="text-slate-600 leading-7">支持慢病风险评估、长期随访与个体化健康管理。</p>
+                </div>
+                <div class="rounded-[1.75rem] bg-[#f8fafb] p-8 border border-slate-200">
+                    <h3 class="text-2xl font-bold corp-ink mb-3">公共卫生</h3>
+                    <p class="text-slate-600 leading-7">面向区域筛查与科研项目，承接共享平台协同服务需求。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-[#17324d]" id="ecosystem">
+        <div class="max-w-7xl mx-auto px-6 grid gap-12 lg:grid-cols-[1fr_0.95fr] items-center">
+            <div class="text-white">
+                <div class="text-sm uppercase tracking-[0.3em] text-[#9fe9d4] mb-4">Ecosystem</div>
+                <h2 class="text-4xl font-bold mb-6">围绕雄安未来之城定位，构建产学研医用协同体系</h2>
+                <p class="text-slate-200 text-lg leading-8">
+                    妙心生物围绕雄安“妙不可言，心向往之”未来之城定位，
+                    与中国雄安集团城市发展投资有限公司、雄安新区中关村科技园共建平台，
+                    将试剂开发、医学检验服务、科研成果转化与场景应用协同推进。
+                </p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-8 shadow-[0_28px_90px_rgba(0,0,0,0.18)]">
+                <div class="text-sm font-medium text-slate-500 mb-4">协同网络</div>
+                <div class="space-y-5">
+                    <div>
+                        <div class="text-lg font-semibold corp-navy">中国雄安集团城市发展投资有限公司</div>
+                        <div class="mt-2 h-px corp-line"></div>
+                    </div>
+                    <div>
+                        <div class="text-lg font-semibold corp-navy">雄安新区中关村科技园</div>
+                        <div class="mt-2 h-px corp-line"></div>
+                    </div>
+                    <div>
+                        <div class="text-lg font-semibold corp-navy">独立医学检验实验室与共享平台</div>
+                        <div class="mt-2 h-px corp-line"></div>
+                    </div>
+                    <div>
+                        <div class="text-lg font-semibold corp-navy">医疗机构、科研院校与健康场景合作方</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="corp-navy-bg text-white py-16">
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
                 <div>
-                    <div class="flex items-center space-x-3 mb-6">
-                        <div class="w-10 h-10 bg-white/20 rounded flex items-center justify-center">
-                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-                            </svg>
-                        </div>
-                        <div class="text-xl font-bold">妙心生物科技</div>
-                    </div>
-                    <p class="text-blue-200 text-sm">雄安新区医学检验实验共享平台</p>
+                    <div class="text-xl font-bold mb-4">妙心生物科技</div>
+                    <p class="text-blue-200 text-sm leading-7">围绕体外诊断试剂、医学检验服务和生信 AI 建设平台型能力。</p>
                 </div>
                 <div>
-                    <h4 class="font-bold mb-4 text-lg">产品服务</h4>
+                    <h4 class="font-bold mb-4 text-lg">核心能力</h4>
                     <ul class="space-y-2 text-blue-200">
-                        <li><a href="#" class="hover:text-white">基因检测试剂盒</a></li>
+                        <li><a href="#" class="hover:text-white">体外诊断试剂</a></li>
                         <li><a href="#" class="hover:text-white">医学检验服务</a></li>
-                        <li><a href="#" class="hover:text-white">科研技术服务</a></li>
+                        <li><a href="#" class="hover:text-white">生信 AI 分析</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="font-bold mb-4 text-lg">应用领域</h4>
+                    <h4 class="font-bold mb-4 text-lg">应用场景</h4>
                     <ul class="space-y-2 text-blue-200">
+                        <li><a href="#" class="hover:text-white">功能医学</a></li>
                         <li><a href="#" class="hover:text-white">妇幼健康</a></li>
                         <li><a href="#" class="hover:text-white">肿瘤防控</a></li>
-                        <li><a href="#" class="hover:text-white">慢病防控</a></li>
                         <li><a href="#" class="hover:text-white">公共卫生</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="font-bold mb-4 text-lg">联系我们</h4>
                     <ul class="space-y-2 text-blue-200">
-                        <li>📞 400-xxx-xxxx</li>
-                        <li>📧 info@magicbiotech.com</li>
-                        <li>📍 河北省雄安新区</li>
+                        <li>400-067-0906</li>
+                        <li>magicbiotech2024@163.com</li>
+                        <li>河北省雄安新区</li>
                     </ul>
                 </div>
             </div>
-            <div class="mt-12 pt-8 border-t border-blue-800 text-center text-blue-300 text-sm">
-                © 2024 妙心生物科技 版权所有 | 冀 ICP 备 xxxxxxxx 号
+            <div class="mt-12 pt-8 border-t border-blue-900 text-center text-blue-300 text-sm">
+                Copyright © 雄安妙心生物科技有限公司 All Rights Reserved
             </div>
         </div>
     </footer>

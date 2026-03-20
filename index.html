@@ -3,162 +3,233 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>妙心生物门户预览站</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>妙心生物官网方案预览</title>
+    <link rel="stylesheet" href="assets/tailwind.css" />
     <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      body {
+        font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      .preview-frame-lg {
+        width: 1440px;
+        height: 960px;
+        transform: scale(0.4);
+        transform-origin: top left;
+        pointer-events: none;
+        border: 0;
+        display: block;
+      }
+
+      .preview-frame-sm {
+        width: 1440px;
+        height: 960px;
+        transform: scale(0.22);
+        transform-origin: top left;
+        pointer-events: none;
+        border: 0;
+        display: block;
+      }
+
+      .preview-shell-lg {
+        height: 384px;
+      }
+
+      .preview-shell-sm {
+        height: 212px;
+      }
+
+      @media (max-width: 1024px) {
+        .preview-frame-lg {
+          transform: scale(0.31);
+        }
+
+        .preview-shell-lg {
+          height: 298px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .preview-frame-lg {
+          transform: scale(0.24);
+        }
+
+        .preview-shell-lg {
+          height: 230px;
+        }
+
+        .preview-frame-sm {
+          transform: scale(0.2);
+        }
+
+        .preview-shell-sm {
+          height: 192px;
+        }
+      }
+    </style>
   </head>
-  <body class="min-h-screen bg-[radial-gradient(circle_at_top,_rgba(16,185,129,0.18),_transparent_38%),linear-gradient(160deg,_#08131f_0%,_#10243a_52%,_#0f172a_100%)] text-white">
-    <div class="mx-auto max-w-7xl px-6 py-10 md:px-8 lg:px-10">
-      <header class="mb-10 overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-2xl shadow-emerald-950/40 backdrop-blur md:p-10">
-        <div class="mb-6 inline-flex items-center gap-3 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-4 py-2 text-sm text-emerald-200">
-          <i data-lucide="sparkles" class="h-4 w-4"></i>
-          单目录部署版预览门户
+  <body class="bg-[#f4f6f9] text-slate-900">
+    <div class="relative overflow-hidden bg-[linear-gradient(135deg,_#f8fbf9_0%,_#fbfdff_56%,_#f1f5ff_100%)]">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(16,185,129,0.08),_transparent_30%),radial-gradient(circle_at_left,_rgba(59,130,246,0.06),_transparent_24%)]"></div>
+
+      <header class="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-7 md:px-8">
+        <div class="flex items-center gap-3">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-lg shadow-emerald-100/80">
+            <i data-lucide="dna" class="h-5 w-5"></i>
+          </div>
+          <div class="text-lg font-semibold tracking-tight">妙心生物</div>
         </div>
-        <div class="grid gap-8 lg:grid-cols-[1.3fr_0.7fr] lg:items-end">
-          <div>
-            <h1 class="mb-4 text-4xl font-black tracking-tight md:text-6xl">妙心生物官网风格预览集合</h1>
-            <p class="max-w-3xl text-base leading-7 text-slate-300 md:text-lg">
-              已将两个来源项目合并为一个目录下的静态预览站。所有页面都使用相对路径，直接把当前目录丢到任意静态服务器即可部署。
-            </p>
-          </div>
-          <div class="grid grid-cols-2 gap-4">
-            <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
-              <div class="text-sm text-slate-400">风格方案</div>
-              <div class="mt-2 text-3xl font-bold text-emerald-300">8+</div>
-            </div>
-            <div class="rounded-2xl border border-white/10 bg-slate-950/40 p-5">
-              <div class="text-sm text-slate-400">可预览页面</div>
-              <div class="mt-2 text-3xl font-bold text-cyan-300">25</div>
-            </div>
-          </div>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="#featured" class="text-sm font-medium text-slate-500 transition hover:text-emerald-700">精选方案</a>
+          <a href="#library" class="text-sm font-medium text-slate-500 transition hover:text-emerald-700">方案库</a>
         </div>
       </header>
 
-      <section class="mb-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        <article class="rounded-[1.75rem] border border-emerald-400/20 bg-gradient-to-br from-emerald-400/15 to-cyan-400/10 p-6 shadow-xl shadow-emerald-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-emerald-200/80">React</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 A · 现代科技感</h2>
-            </div>
-            <span class="rounded-full bg-emerald-300/15 px-3 py-1 text-sm text-emerald-200">深色沉浸</span>
+      <section class="relative mx-auto max-w-7xl px-6 pb-14 pt-12 md:px-8 md:pb-16 md:pt-16">
+        <div class="max-w-4xl">
+          <div class="inline-flex items-center gap-2 rounded-full border border-emerald-100 bg-white/80 px-4 py-2 text-sm font-medium text-emerald-700 shadow-sm shadow-emerald-100/40">
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            体外诊断试剂 + 检测服务 + 生信 AI
           </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">玻璃态、渐变霓虹、数据感很强，适合走高科技与平台实力表达。</p>
-          <div class="space-y-3">
-            <a href="design-a.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>首页预览</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-            <a href="products-a.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>产品与服务</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-            <a href="about-a.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>关于我们</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-            <a href="news-a.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>新闻中心</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-          </div>
-        </article>
+          <h1 class="mt-6 text-5xl font-black leading-[1.02] tracking-tight text-slate-950 md:text-6xl">
+            围绕妙心核心业务的
+            <span class="block text-emerald-700">官网方向提案</span>
+          </h1>
+          <p class="mt-8 max-w-2xl text-lg leading-8 text-slate-500">
+            优先推荐更适合品牌落地的两条主线: 稳重可信的专业企业官网，以及更强调平台协同与业务入口的现代门户官网。
+          </p>
+        </div>
+      </section>
+    </div>
 
-        <article class="rounded-[1.75rem] border border-cyan-400/20 bg-gradient-to-br from-cyan-400/15 to-blue-400/10 p-6 shadow-xl shadow-cyan-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-cyan-200/80">React</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 B · 清新医疗风</h2>
+    <main class="mx-auto max-w-7xl px-6 pb-20 md:px-8 md:pb-28">
+      <section id="featured" class="mt-0 md:mt-2">
+        <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">Top Picks</div>
+            <div class="mt-3 text-3xl font-bold tracking-tight text-slate-950 md:text-[2.4rem]">最高推荐</div>
+          </div>
+          <p class="max-w-xl text-sm leading-7 text-slate-500 md:text-right">
+            两套方案都紧贴妙心的业务主轴，但表达重点不同: 01 更适合树立企业信誉，02 更适合强调平台能力与业务入口。
+          </p>
+        </div>
+        <div class="grid gap-8 lg:grid-cols-2">
+          <a href="04-professional-corp.html" class="group overflow-hidden rounded-[2.75rem] border border-[#d9e7dc] bg-[linear-gradient(180deg,_#ffffff_0%,_#fbfdfb_100%)] shadow-[0_28px_90px_rgba(28,60,39,0.10)] transition hover:-translate-y-1 hover:shadow-[0_38px_100px_rgba(28,60,39,0.14)]">
+            <div class="flex items-start justify-between px-8 pb-7 pt-8">
+              <div>
+                <div class="inline-flex items-center gap-2 rounded-full bg-[#edf7f0] px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#5d7c65]">最高推荐 01</div>
+                <div class="mt-3 text-[34px] font-bold tracking-tight text-slate-950">专业企业风</div>
+                <div class="mt-3 max-w-md text-sm leading-7 text-slate-500">更突出独立医学检验实验室、技术平台矩阵与企业合作可信度，适合官网正式落地。</div>
+              </div>
+              <div class="rounded-full border border-[#d9e7dc] bg-[#f7fbf8] p-3 text-[#5d7c65] transition group-hover:bg-[#edf7f0]">
+                <i data-lucide="arrow-up-right" class="h-5 w-5"></i>
+              </div>
             </div>
-            <span class="rounded-full bg-cyan-300/15 px-3 py-1 text-sm text-cyan-200">浅色亲和</span>
-          </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">更偏医疗服务、用户友好和轻量商业化表达，页面气质更柔和。</p>
-          <div class="space-y-3">
-            <a href="design-b.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>首页预览</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-            <a href="products-b.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>产品与服务</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-          </div>
-        </article>
+            <div class="px-8 pb-6">
+              <div class="h-px bg-[linear-gradient(90deg,_rgba(93,124,101,0.24),_rgba(93,124,101,0.02))]"></div>
+            </div>
+            <div class="preview-shell-lg overflow-hidden bg-[#f4f7f4]">
+              <iframe src="04-professional-corp.html" title="方案 01 首页预览" class="preview-frame-lg"></iframe>
+            </div>
+          </a>
 
-        <article class="rounded-[1.75rem] border border-fuchsia-400/20 bg-gradient-to-br from-fuchsia-400/15 to-violet-400/10 p-6 shadow-xl shadow-fuchsia-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-fuchsia-200/80">Static</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 01 · 现代极简</h2>
+          <a href="modern-portal/index.html" class="group overflow-hidden rounded-[2.75rem] border border-[#dbe4f6] bg-[linear-gradient(180deg,_#ffffff_0%,_#f8fbff_100%)] shadow-[0_28px_90px_rgba(25,51,95,0.10)] transition hover:-translate-y-1 hover:shadow-[0_38px_100px_rgba(25,51,95,0.14)]">
+            <div class="flex items-start justify-between px-8 pb-6 pt-7">
+              <div>
+                <div class="inline-flex items-center gap-2 rounded-full bg-[#eef4ff] px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#506790]">最高推荐 02</div>
+                <div class="mt-3 text-[34px] font-bold tracking-tight text-slate-950">现代门户风</div>
+                <div class="mt-3 max-w-md text-sm leading-7 text-slate-500">更强调体外诊断、检测服务与 AI 平台的协同入口，适合做平台型官网与业务展示门户。</div>
+              </div>
+              <div class="rounded-full border border-[#dbe4f6] bg-[#f6f9ff] p-3 text-[#506790] transition group-hover:bg-[#eef4ff]">
+                <i data-lucide="arrow-up-right" class="h-5 w-5"></i>
+              </div>
             </div>
-            <span class="rounded-full bg-fuchsia-300/15 px-3 py-1 text-sm text-fuchsia-200">简洁企业</span>
-          </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">白底极简、清爽干净，适合快速落地正式官网。</p>
-          <div class="grid gap-3 sm:grid-cols-2">
-            <a href="01-modern-minimal.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">首页</a>
-            <a href="01-modern-minimal-about.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">关于</a>
-            <a href="01-modern-minimal-products.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">产品</a>
-            <a href="01-modern-minimal-technology.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">技术</a>
-            <a href="01-modern-minimal-news.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">新闻</a>
-            <a href="01-modern-minimal-contact.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">联系</a>
-          </div>
-        </article>
-
-        <article class="rounded-[1.75rem] border border-indigo-400/20 bg-gradient-to-br from-indigo-400/15 to-sky-400/10 p-6 shadow-xl shadow-indigo-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-indigo-200/80">Static</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 01 扩展页</h2>
+            <div class="px-8 pb-6">
+              <div class="h-px bg-[linear-gradient(90deg,_rgba(80,103,144,0.24),_rgba(80,103,144,0.02))]"></div>
             </div>
-            <span class="rounded-full bg-indigo-300/15 px-3 py-1 text-sm text-indigo-200">另一套内页</span>
-          </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">同样基于现代极简方向，保留了另一组内页版本，方便横向比较内容表达。</p>
-          <div class="grid gap-3 sm:grid-cols-2">
-            <a href="01-about.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">关于</a>
-            <a href="01-products.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">产品</a>
-            <a href="01-technology.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">技术</a>
-            <a href="01-news.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">新闻</a>
-            <a href="01-contact.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">联系</a>
-          </div>
-        </article>
-
-        <article class="rounded-[1.75rem] border border-blue-400/20 bg-gradient-to-br from-blue-400/15 to-cyan-400/10 p-6 shadow-xl shadow-blue-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-blue-200/80">Static</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 02 · 科技未来</h2>
+            <div class="preview-shell-lg overflow-hidden bg-[#edf3fb]">
+              <iframe src="modern-portal/index.html" title="方案 02 首页预览" class="preview-frame-lg"></iframe>
             </div>
-            <span class="rounded-full bg-blue-300/15 px-3 py-1 text-sm text-blue-200">强科技感</span>
-          </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">更偏蓝色未来科技调性，适合突出实验室、研发平台与前沿技术。</p>
-          <div class="grid gap-3 sm:grid-cols-2">
-            <a href="02-tech-future.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">首页</a>
-            <a href="02-about.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">关于</a>
-            <a href="02-products.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">产品</a>
-            <a href="02-technology.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">技术</a>
-            <a href="02-news.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">新闻</a>
-            <a href="02-contact.html" class="rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">联系</a>
-          </div>
-        </article>
-
-        <article class="rounded-[1.75rem] border border-amber-400/20 bg-gradient-to-br from-amber-400/15 to-rose-400/10 p-6 shadow-xl shadow-amber-950/20">
-          <div class="mb-4 flex items-center justify-between">
-            <div>
-              <div class="text-sm uppercase tracking-[0.3em] text-amber-200/80">Single Page</div>
-              <h2 class="mt-1 text-2xl font-bold">方案 03 / 04</h2>
-            </div>
-            <span class="rounded-full bg-amber-300/15 px-3 py-1 text-sm text-amber-200">气质对比</span>
-          </div>
-          <p class="mb-5 text-sm leading-6 text-slate-300">一个偏温暖人文，一个偏专业企业，适合快速看视觉方向。</p>
-          <div class="space-y-3">
-            <a href="03-warm-human.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>方案 03 · 温暖人文</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-            <a href="04-professional-corp.html" class="flex items-center justify-between rounded-2xl border border-white/10 bg-black/20 px-4 py-3 hover:bg-black/35">
-              <span>方案 04 · 专业企业</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-            </a>
-          </div>
-        </article>
+          </a>
+        </div>
       </section>
 
-      <footer class="rounded-[1.75rem] border border-white/10 bg-white/5 px-6 py-5 text-sm text-slate-400 backdrop-blur">
-        当前目录已是最终部署目录。入口文件为 <strong class="text-slate-200">index.html</strong>，其余预览页全部与入口位于同一级。
-      </footer>
-    </div>
+      <section id="library" class="mt-24 md:mt-28">
+        <div class="mb-10 flex items-end justify-between gap-6">
+          <div>
+            <div class="text-sm font-medium uppercase tracking-[0.28em] text-slate-400">More Directions</div>
+            <div class="mt-3 text-3xl font-bold tracking-tight text-slate-950">更多备选</div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <a href="design-a.html" class="group overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.05)] transition hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+            <div class="flex items-center justify-between px-6 pb-4 pt-5">
+              <div>
+                <div class="text-sm font-medium text-emerald-700">03</div>
+                <div class="mt-2 text-xl font-bold tracking-tight text-slate-950">现代科技感</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-slate-300 transition group-hover:text-emerald-700"></i>
+            </div>
+            <div class="preview-shell-sm overflow-hidden bg-slate-100">
+              <iframe src="design-a.html" title="方案 03 首页预览" class="preview-frame-sm"></iframe>
+            </div>
+          </a>
+
+          <a href="design-b.html" class="group overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.05)] transition hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+            <div class="flex items-center justify-between px-6 pb-4 pt-5">
+              <div>
+                <div class="text-sm font-medium text-cyan-700">04</div>
+                <div class="mt-2 text-xl font-bold tracking-tight text-slate-950">清新医疗风</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-slate-300 transition group-hover:text-cyan-700"></i>
+            </div>
+            <div class="preview-shell-sm overflow-hidden bg-slate-100">
+              <iframe src="design-b.html" title="方案 04 首页预览" class="preview-frame-sm"></iframe>
+            </div>
+          </a>
+
+          <a href="01-modern-minimal.html" class="group overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.05)] transition hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+            <div class="flex items-center justify-between px-6 pb-4 pt-5">
+              <div>
+                <div class="text-sm font-medium text-fuchsia-700">05</div>
+                <div class="mt-2 text-xl font-bold tracking-tight text-slate-950">现代极简风</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-slate-300 transition group-hover:text-fuchsia-700"></i>
+            </div>
+            <div class="preview-shell-sm overflow-hidden bg-slate-100">
+              <iframe src="01-modern-minimal.html" title="方案 05 首页预览" class="preview-frame-sm"></iframe>
+            </div>
+          </a>
+
+          <a href="03-warm-human.html" class="group overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.05)] transition hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+            <div class="flex items-center justify-between px-6 pb-4 pt-5">
+              <div>
+                <div class="text-sm font-medium text-amber-700">06</div>
+                <div class="mt-2 text-xl font-bold tracking-tight text-slate-950">温暖人文风</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-slate-300 transition group-hover:text-amber-700"></i>
+            </div>
+            <div class="preview-shell-sm overflow-hidden bg-slate-100">
+              <iframe src="03-warm-human.html" title="方案 06 首页预览" class="preview-frame-sm"></iframe>
+            </div>
+          </a>
+
+          <a href="02-tech-future.html" class="group overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.05)] transition hover:-translate-y-1 hover:shadow-[0_24px_60px_rgba(15,23,42,0.08)]">
+            <div class="flex items-center justify-between px-6 pb-4 pt-5">
+              <div>
+                <div class="text-sm font-medium text-blue-700">07</div>
+                <div class="mt-2 text-xl font-bold tracking-tight text-slate-950">科技未来风</div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-4 w-4 text-slate-300 transition group-hover:text-blue-700"></i>
+            </div>
+            <div class="preview-shell-sm overflow-hidden bg-slate-100">
+              <iframe src="02-tech-future.html" title="方案 07 首页预览" class="preview-frame-sm"></iframe>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
 
     <script>
       lucide.createIcons();

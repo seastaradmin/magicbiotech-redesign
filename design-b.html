@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>雄安妙心生物科技有限公司 - 方案 B：清新医疗风</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/tailwind.css" />
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
@@ -32,27 +32,27 @@
       const companyData = {
         stats: [
           { number: "19988+", label: "服务合作客户" },
-          { number: "100+", label: "专家和技术人员" },
-          { number: "1000+", label: "实验室面积 m²" }
+          { number: "1000+m²", label: "独立医学检验实验室" },
+          { number: "5+", label: "核心技术平台" }
         ],
         products: [
-          { title: "生育健康", desc: "不断提升检测技术、优化检测流程", color: "#EC4899" },
-          { title: "遗传病检测", desc: "实现更多遗传病的精准检测", color: "#3B82F6" },
-          { title: "肿瘤检测", desc: "覆盖肿瘤全病程的分子检测", color: "#8B5CF6" },
-          { title: "科技服务", desc: "高水平的测序分析服务", color: "#10B981" }
+          { title: "体外诊断试剂", desc: "基因检测 IVD 试剂盒研发、生产与销售", color: "#EC4899" },
+          { title: "医学检验服务", desc: "面向医疗机构与患者的精准检验服务", color: "#3B82F6" },
+          { title: "生信 AI 分析", desc: "让多组学数据解读更快、更准、更可用", color: "#8B5CF6" },
+          { title: "科研技术平台", desc: "测序、质谱、PCR、免疫、流式平台协同", color: "#10B981" }
         ],
         business: [
-          { title: "优生优育", items: ["叶酸基因检测 plus", "维生素 D 基因检测", "脊髓性肌萎缩症"], icon: "baby" },
-          { title: "血栓前状态", items: ["同型半胱氨酸代谢谱", "血栓四项", "遗传性易栓症"], icon: "droplet" },
-          { title: "慢病管理", items: ["阿尔兹海默症筛查", "高血压用药基因", "精神用药基因"], icon: "stethoscope" },
-          { title: "免疫状态", items: ["NK 细胞毒性", "淋巴细胞亚群", "HLA 多态性"], icon: "shield" },
-          { title: "肿瘤早筛", items: ["泛癌甲基化", "肺癌甲基化", "肝癌甲基化"], icon: "circle-alert" },
-          { title: "环境与营养", items: ["环境激素检测", "营养与毒物分析", "维生素检测"], icon: "leaf" }
+          { title: "功能医学", items: ["多组学健康评估", "营养与代谢分析", "主动健康管理"], icon: "leaf" },
+          { title: "妇幼健康", items: ["出生缺陷筛查", "生育健康检测", "围孕期管理"], icon: "baby" },
+          { title: "感染防治", items: ["病原检测", "免疫状态评估", "感染风险管理"], icon: "shield" },
+          { title: "肿瘤防控", items: ["肿瘤早筛", "肿瘤分子分型", "全病程检测支持"], icon: "circle-alert" },
+          { title: "慢病防控", items: ["慢病风险评估", "个体化用药指导", "长期随访管理"], icon: "stethoscope" },
+          { title: "公共卫生", items: ["区域筛查项目", "科研成果转化", "共享平台协同服务"], icon: "droplet" }
         ],
         news: [
-          { date: "2025-07-18", title: "妙心医学满分通过国家卫健委临检中心 6 项室间质评", tag: "喜讯", color: "bg-red-100 text-red-600" },
-          { date: "2025-07-18", title: "携手功能医学专家厉昀教授，共筑健康管理新未来", tag: "合作", color: "bg-blue-100 text-blue-600" },
-          { date: "2025-07-18", title: "校企协同医学检验人才培养 共探产学研融合新路径", tag: "战略", color: "bg-purple-100 text-purple-600" }
+          { date: "2025-07-18", title: "共享实验平台持续升级，覆盖测序、质谱、PCR、免疫与流式能力", tag: "平台", color: "bg-red-100 text-red-600" },
+          { date: "2025-07-18", title: "妙心生物推出体外诊断试剂与医学检验服务一体化门户", tag: "产品", color: "bg-blue-100 text-blue-600" },
+          { date: "2025-07-18", title: "生信 AI 解读能力升级，面向功能医学与肿瘤防控提供支持", tag: "AI", color: "bg-purple-100 text-purple-600" }
         ]
       };
       
@@ -81,7 +81,7 @@
               <div className="hidden md:flex items-center gap-8">
                 <a href="#" className="hover:text-emerald-600 transition font-medium">首页</a>
                 <a href="#products" className="hover:text-emerald-600 transition font-medium">产品与服务</a>
-                <a href="#business" className="hover:text-emerald-600 transition font-medium">主营板块</a>
+                <a href="#business" className="hover:text-emerald-600 transition font-medium">解决方案</a>
                 <a href="#news" className="hover:text-emerald-600 transition font-medium">新闻中心</a>
                 <a href="#about" className="hover:text-emerald-600 transition font-medium">关于我们</a>
               </div>
@@ -107,26 +107,26 @@
               <div>
                 <div className="inline-flex items-center gap-2 bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
                   <i data-lucide="sparkles" className="w-4 h-4"></i>
-                  雄安新区重点生物科技企业
+                  体外诊断试剂 + 检测服务 + 生信 AI
                 </div>
                 
                 <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-                  基因检测
-                  <span className="block gradient-text">守护生命健康</span>
+                  智能检验
+                  <span className="block gradient-text">服务真实医疗场景</span>
                 </h1>
                 
                 <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                  以多组学医检数据和生信 AI 人工智能技术，为医疗机构和患者提供
-                  <span className="font-semibold text-emerald-600">体外诊断试剂</span>和
-                  <span className="font-semibold text-emerald-600">医学检验服务</span>
+                  妙心生物聚焦体外诊断试剂、医学检验服务与生信 AI，
+                  以独立医学检验实验室和共享平台能力，
+                  服务医疗机构、科研团队与患者
                 </p>
                 
                 <div className="flex flex-wrap gap-4">
                   <button className="bg-gradient-to-r from-emerald-500 to-blue-500 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition transform hover:scale-105">
-                    探索产品
+                    查看核心业务
                   </button>
                   <button className="bg-white text-gray-700 px-8 py-4 rounded-full font-bold text-lg shadow-md hover:shadow-lg transition border-2 border-gray-200">
-                    了解更多
+                    了解技术平台
                   </button>
                 </div>
                 
@@ -147,10 +147,10 @@
                   </div>
                   <div className="mt-6">
                     <div className="flex items-center justify-between mb-4">
-                      <h3 className="text-xl font-bold">共享实验室</h3>
+                      <h3 className="text-xl font-bold">独立医学检验实验室</h3>
                       <span className="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-medium">1000m²</span>
                     </div>
-                    <p className="text-gray-600">与中国雄安集团、雄安新区中关村科技园共同打造</p>
+                    <p className="text-gray-600">与中国雄安集团、雄安新区中关村科技园共同打造共享实验平台</p>
                   </div>
                 </div>
                 
@@ -199,8 +199,8 @@
           <section id="business" className="py-24 px-6 bg-white">
             <div className="max-w-7xl mx-auto">
               <div className="text-center mb-16">
-                <h2 className="text-4xl font-bold mb-4">主营板块</h2>
-                <p className="text-gray-600">Business Areas</p>
+                <h2 className="text-4xl font-bold mb-4">解决方案</h2>
+                <p className="text-gray-600">Solutions</p>
               </div>
               
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -272,17 +272,18 @@
                     </div>
                   </div>
                   <p className="text-gray-400 text-sm leading-relaxed">
-                    雄安新区以"体外诊断试剂 + 检测服务 + 人工智能"为主的生物科技公司
+                    以体外诊断试剂、医学检验服务和生信 AI 为主，
+                    通过共享平台能力服务功能医学、妇幼健康、感染防治、肿瘤防控与公共卫生
                   </p>
                 </div>
                 
                 <div>
                   <h4 className="font-bold mb-4">产品与服务</h4>
                   <ul className="space-y-2 text-gray-400 text-sm">
-                    <li><a href="#" className="hover:text-emerald-400 transition">生育健康</a></li>
-                    <li><a href="#" className="hover:text-emerald-400 transition">遗传病检测</a></li>
-                    <li><a href="#" className="hover:text-emerald-400 transition">肿瘤检测</a></li>
-                    <li><a href="#" className="hover:text-emerald-400 transition">科技服务</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">体外诊断试剂</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">医学检验服务</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">生信 AI 分析</a></li>
+                    <li><a href="#" className="hover:text-emerald-400 transition">科研技术平台</a></li>
                   </ul>
                 </div>
                 
